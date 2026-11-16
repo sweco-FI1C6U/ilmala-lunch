@@ -39,6 +39,11 @@
     "es": "Filete de pollo empanado «al estilo sureño»",
     "zh-CN": "“南方风味”面包屑炸鸡里脊"
   },
+  "\"Tex mex\" chili sin carnea soijarouheesta": {
+    "en": "\"Tex-Mex\" chili sin carne made with soy mince",
+    "es": "Chili «tex-mex» sin carne, elaborado con soja triturada",
+    "zh-CN": "用大豆碎肉制作的“Tex-Mex”无肉辣椒酱"
+  },
   "( Inkiväärinen linssikeitto )": {
     "en": "(Ginger Lentil Soup)",
     "es": "( Sopa de lentejas al jengibre )",
@@ -214,6 +219,11 @@
     "es": "Envía tus comentarios",
     "zh-CN": "提供反馈"
   },
+  "Annanperunaa/ Paistettuja kasviksia": {
+    "en": "Potato Salad / Roasted Vegetables",
+    "es": "Patatas asadas / Verduras asadas",
+    "zh-CN": "安娜土豆/ 炒蔬菜"
+  },
   "Appelsiininen porkkanasosekeitto": {
     "en": "Orange Carrot Soup",
     "es": "Sopa de zanahoria con naranja",
@@ -238,6 +248,11 @@
     "en": "Roast Pork with Rosemary – Pork in Rosemary Sauce",
     "es": "Asado de cerdo al romero – Cerdo con salsa de romero",
     "zh-CN": "迷迭香烤猪肉——迷迭香酱汁烤猪肉"
+  },
+  "Arrosto di maiale alle erbe e vino bianco – Possua yrtti-valkoviinikastikkeessa": {
+    "en": "Roast Pork with Herbs and White Wine – Pork in a Herb and White Wine Sauce",
+    "es": "Asado de cerdo con hierbas y vino blanco – Possua con salsa de hierbas y vino blanco",
+    "zh-CN": "香草白葡萄酒烤猪肉——配香草白葡萄酒酱汁"
   },
   "Arroz a la tumbada": {
     "en": "Arroz a la tumbada",
@@ -389,6 +404,11 @@
     "es": "Patatas a la albahaca / Arroz con hierbas",
     "zh-CN": "罗勒土豆/香草米饭"
   },
+  "Basilikaperunaa/Ratatouille": {
+    "en": "Basil Potatoes/Ratatouille",
+    "es": "Patatas a la albahaca/Ratatouille",
+    "zh-CN": "罗勒土豆/法式炖蔬菜"
+  },
   "Basilikaperunoita": {
     "en": "Basil Potatoes",
     "es": "Patatas a la albahaca",
@@ -428,6 +448,11 @@
     "en": "Sweet Potato and Coconut Soup",
     "es": "Sopa de boniato y coco",
     "zh-CN": "红薯椰子汤"
+  },
+  "Bataatti-perunamuhennosta": {
+    "en": "Sweet Potato and Potato Mash",
+    "es": "Guiso de boniato y patata",
+    "zh-CN": "红薯土豆炖菜"
   },
   "Bataattikeittoa, maapähkinävoilla ja paahdettuja siemeniä": {
     "en": "Sweet potato soup with peanut butter and toasted seeds",
@@ -884,6 +909,11 @@
     "es": "Hamburguesa vegetariana clásica - Beyond: filete, queso cheddar, mayonesa de chile, cebolla roja marinada, tomate, pepinillos y lechuga. Además, patatas fritas rústicas.",
     "zh-CN": "经典素汉堡——Beyond素肉饼、切达奶酪、辣椒蛋黄酱、腌红洋葱、番茄、咸黄瓜和生菜。此外还有乡村风味薯条"
   },
+  "Cosce di pollo alle cacciatore – Kanan koipia oliivi-tomaattikastikkeella": {
+    "en": "Cosce di pollo alle cacciatore – Chicken Thighs with Olive and Tomato Sauce",
+    "es": "Cosce di pollo alle cacciatore – Muslos de pollo con salsa de aceitunas y tomate",
+    "zh-CN": "猎人风味鸡腿——橄榄番茄酱鸡腿"
+  },
   "Cotoletta di maiale impanata – Paneroituja possun pihvejä": {
     "en": "Cotoletta di maiale impanata – Breaded pork cutlets",
     "es": "Cotoletta di maiale impanata – Chuleta de cerdo empanada",
@@ -957,6 +987,11 @@
   "Crespelle con spinaci – Pinaattilettuja": {
     "en": "Crespelle con spinaci – Spinach Crepes",
     "es": "Crespelle con espinacas – Crepes de espinacas",
+    "zh-CN": "菠菜薄饼 – 菠菜煎饼"
+  },
+  "Crespelle di spinaci – Pinaattilettuja": {
+    "en": "Crespelle di spinaci – Spinach Crepes",
+    "es": "Crespelle di spinaci – Crepes de espinacas",
     "zh-CN": "菠菜薄饼 – 菠菜煎饼"
   },
   "Crispy chicken bites": {
@@ -1044,6 +1079,11 @@
     "es": "Mousse de dominó",
     "zh-CN": "多米诺慕斯"
   },
+  "Donitsilajitelma": {
+    "en": "Assorted Donuts",
+    "es": "Surtido de donuts",
+    "zh-CN": "各种甜甜圈"
+  },
   "Dylan klassikko! Ahvenanmaalaista uunimakkaraa sekä suolakurkkuja": {
     "en": "A Dylan classic! Åland oven-baked sausage and pickled cucumbers",
     "es": "¡Un clásico de Dylan! Salchichas al horno de las Islas Åland y pepinillos",
@@ -1073,6 +1113,11 @@
     "en": "Fagioli all’uccelletto – A Tuscan Bean Dish",
     "es": "Fagioli all’uccelletto – Guiso de alubias a la toscana",
     "zh-CN": "Fagioli all’uccelletto——托斯卡纳风味豆子炖菜"
+  },
+  "Fagioli e lenticchie alla Toscana – Papuja ja linssejä toscanalaisittain": {
+    "en": "Fagioli e lenticchie alla Toscana – Beans and Lentils, Tuscan-Style",
+    "es": "Fagioli e lenticchie alla Toscana – Alubias y lentejas al estilo toscano",
+    "zh-CN": "托斯卡纳风味豆类与扁豆——托斯卡纳式豆类与扁豆"
   },
   "Fagioli misti e halloumi – Papuja & halloumia": {
     "en": "Fagioli misti e halloumi – Beans & Halloumi",
@@ -1239,6 +1284,11 @@
     "es": "Bacalao frito con mayonesa de pepinillos de la casa",
     "zh-CN": "炸鳕鱼配自制咸黄瓜蛋黄酱"
   },
+  "Friteeratut ”kanansormet”": {
+    "en": "Deep-Fried \"Chicken Fingers\"",
+    "es": "«Dedos de pollo» fritos",
+    "zh-CN": "油炸“鸡手指”"
+  },
   "Frittikanaa ja buffalomajoneesia": {
     "en": "Fried Chicken and Buffalo Mayonnaise",
     "es": "Pollo frito y mayonesa de búfala",
@@ -1248,6 +1298,11 @@
     "en": "Fried Chicken and Gochujang Mayonnaise",
     "es": "Pollo frito y mayonesa de gochujang",
     "zh-CN": "炸鸡配韩式辣椒酱蛋黄酱"
+  },
+  "Frittikanaa kenraali Tso´n tapaan sekä sweet chili-dippiä": {
+    "en": "General Tso's Fried Chicken with Sweet Chili Dip",
+    "es": "Pollo frito al estilo del general Tso con salsa de chile dulce",
+    "zh-CN": "左宗棠式炸鸡配甜辣椒蘸酱"
   },
   "Frittiperunamix": {
     "en": "Fried Potato Mix",
@@ -1289,6 +1344,11 @@
     "es": "Fusilli con setas y panceta – Fusilli con setas y panceta",
     "zh-CN": "蘑菇培根螺旋面 – 配蘑菇和培根的螺旋面"
   },
+  "Gambretti nuggets – Rapunugetteja": {
+    "en": "Gambretti Nuggets – Shrimp Nuggets",
+    "es": "Nuggets de gambas – Nuggets de cangrejo",
+    "zh-CN": "Gambretti 蟹肉块——小龙虾肉块"
+  },
   "Gnocchi al gorgonzola – Gnocchia & gorgonzola -juustoa": {
     "en": "Gnocchi al gorgonzola – Gnocchi & Gorgonzola cheese",
     "es": "Ñoquis al gorgonzola – Ñoquis y queso gorgonzola",
@@ -1308,6 +1368,11 @@
     "en": "Chicken Glazed with Gochujang",
     "es": "Pollo glaseado con gochujang",
     "zh-CN": "韩式辣椒酱焖鸡"
+  },
+  "Gochujang-maustettua nuudelia, kasviksia sekä paahdettua hernistä ja sweet chili -soijaa": {
+    "en": "Gochujang-seasoned noodles, vegetables, roasted peas, and sweet chili soy sauce",
+    "es": "Fideos aderezados con gochujang, verduras, guisantes tostados y salsa de soja con chile dulce",
+    "zh-CN": "韩式辣椒酱拌面、时蔬、烤豌豆和甜辣酱油"
   },
   "Gorgonzolalla maustettua kukkakaalikeittoa": {
     "en": "Cauliflower Soup Flavored with Gorgonzola",
@@ -1434,6 +1499,11 @@
     "es": "Cochinillo estofado en salsa de cerveza oscura",
     "zh-CN": "用深色啤酒酱汁炖制的猪肉"
   },
+  "Haudutettua puna-ahventa & valkoviinikastiketta": {
+    "en": "Braised Red Perch & White Wine Sauce",
+    "es": "Perca roja guisada con salsa de vino blanco",
+    "zh-CN": "炖红鲈鱼配白葡萄酒酱汁"
+  },
   "Haudutettua puna-ahventa hummerikastikkeessa": {
     "en": "Braised Red Perch in Lobster Sauce",
     "es": "Perca roja guisada con salsa de langosta",
@@ -1453,6 +1523,11 @@
     "en": "Slow-Cooked Oven-Baked Barley Porridge",
     "es": "Gachas de avena al horno",
     "zh-CN": "慢炖烤箱燕麦粥"
+  },
+  "Hauki-katkarapupihvejä & vaahdotettua ranskankermaa": {
+    "en": "Pike and Shrimp Patties & Whipped French Cream",
+    "es": "Filetes de lucio y gambas con nata francesa montada",
+    "zh-CN": "鲈鱼虾肉饼配打发法国奶油"
   },
   "Hawaijinleikettä grillatulla tuore ananaksella": {
     "en": "Hawaiian Salad with Grilled Fresh Pineapple",
@@ -1524,6 +1599,11 @@
     "es": "Perca roja cocinada a fuego lento con pesto de limón",
     "zh-CN": "慢炖红鲈配柠檬青酱"
   },
+  "Hitaasti haudutettua puna-ahventa valkoviinikastikkeessa": {
+    "en": "Slow-simmered red perch in a white wine sauce",
+    "es": "Perca roja cocinada a fuego lento en salsa de vino blanco",
+    "zh-CN": "用白葡萄酒酱汁慢炖的红鲈鱼"
+  },
   "Homeinen keitto / Perinteinen hernekeitto": {
     "en": "Mushroom Soup / Traditional Pea Soup",
     "es": "Sopa de guisantes / Sopa tradicional de guisantes",
@@ -1568,6 +1648,11 @@
     "en": "Honey-roasted seasonal root vegetables and potatoes",
     "es": "Verduras de temporada y patatas asadas con miel",
     "zh-CN": "蜂蜜烤时令根茎类蔬菜和土豆"
+  },
+  "Härän Hangersteakia ja juureksia Madeira-kastikkeessa": {
+    "en": "Beef Hanger Steak and Root Vegetables in Madeira Sauce",
+    "es": "Filete de ternera y verduras en salsa de Madeira",
+    "zh-CN": "马德拉酱汁炖牛里脊配根茎蔬菜"
   },
   "Hölskypottuja": {
     "en": "Tossed potatoes",
@@ -1643,6 +1728,11 @@
     "en": "Indian spinach curry \"Palak paneer\" with paneer, available in a vegan version",
     "es": "Salsa india de espinacas «Palak paneer» con queso de pan, disponible en versión vegana",
     "zh-CN": "印度菠菜酱“Palak paneer”（配面包奶酪）现推出纯素版本"
+  },
+  "Intialaista pinaattikastiketta \"Palak paneer\" leipäjuustosta": {
+    "en": "Indian spinach sauce \"Palak paneer\" made with bread cheese",
+    "es": "Salsa india de espinacas «Palak paneer» con queso paneer",
+    "zh-CN": "用面包奶酪制作的印度菠菜酱“Palak paneer”"
   },
   "Intialaista pinaattikastiketta \"palak paneer\" tofulla": {
     "en": "Indian spinach sauce \"palak paneer\" with tofu",
@@ -1938,6 +2028,11 @@
     "en": "Chicken, scallions, and roasted peanuts in Kung Pao sauce",
     "es": "Pollo, cebollas tiernas y cacahuetes tostados en salsa Kung Pao",
     "zh-CN": "鸡肉、青葱和烤花生，配以宫保酱汁"
+  },
+  "Kanafajiitas, paprikaa ja paistettua sipulia": {
+    "en": "Chicken fajitas, bell peppers, and sautéed onions",
+    "es": "Fajitas de pollo, pimientos y cebolla frita",
+    "zh-CN": "鸡肉法吉塔、彩椒和煎洋葱"
   },
   "Kanakebabia chilillä höystetyllä tomaattikastikkeella": {
     "en": "Chicken kebab with tomato sauce seasoned with chili",
@@ -2249,6 +2344,11 @@
     "es": "Versión cremosa del pyttipannu",
     "zh-CN": "奶油版煎蛋饼"
   },
+  "Kermaista gorgonzola-kanapastaa, pinaattia": {
+    "en": "Creamy Gorgonzola Chicken Pasta with Spinach",
+    "es": "Pasta cremosa con pollo y gorgonzola, espinacas",
+    "zh-CN": "奶油戈贡佐拉鸡肉意面，配菠菜"
+  },
   "Kermaista merilohikeittoa ja saaristolaisleipää": {
     "en": "Creamy salmon soup and archipelago bread",
     "es": "Sopa cremosa de salmón y pan del archipiélago",
@@ -2549,6 +2649,11 @@
     "es": "Pollo finlandés al estilo indio: pollo al mantequilla",
     "zh-CN": "印度风味的本土鸡肉——黄油鸡"
   },
+  "Kotimaista kananpoikaa cheddarjalapenokastikkeessa": {
+    "en": "Domestic chicken in cheddar jalapeño sauce",
+    "es": "Pollo de granja con salsa de cheddar y jalapeños",
+    "zh-CN": "芬兰本土小鸡配切达奶酪酱"
+  },
   "Kotimaista kananpoikaa teriyakikastikkeessa ja tuoreita yrttejä": {
     "en": "Finnish chicken in teriyaki sauce with fresh herbs",
     "es": "Pollo de granja con salsa teriyaki y hierbas frescas",
@@ -2558,6 +2663,11 @@
     "en": "Greek vegetable stew \"Stifado\" with beef and bell pepper dip",
     "es": "Estofado griego de verduras «Stifado» con carne de ternera y salsa de pimientos",
     "zh-CN": "希腊蔬菜炖菜“Stifado”配牛腩，佐以甜椒蘸酱"
+  },
+  "Kreikkalainen lasagne \"pastitsio\" parmesaanilla sekä rucolalla": {
+    "en": "Greek lasagna \"pastitsio\" with Parmesan and arugula",
+    "es": "Lasaña griega «pastitsio» con parmesano y rúcula",
+    "zh-CN": "希腊千层面“帕斯蒂奇奥”，配帕尔马干酪和芝麻菜"
   },
   "Kreikkalaiset täytetyt munakoisot kasvisversiona": {
     "en": "Greek Stuffed Eggplant (Vegetarian Version)",
@@ -2674,6 +2784,11 @@
     "es": "LA SIN BUFFET DE PIZZA",
     "zh-CN": "洛杉矶无披萨自助餐"
   },
+  "La Ilman maukkaita lindströminpihvejä ja karamellisoitua sipulia ruskeassa kastikkeessa": {
+    "en": "La Ilman's delicious Lindström steaks and caramelized onions in a brown sauce",
+    "es": "La: Sabrosas chuletas de Lindström y cebolla caramelizada en salsa marrón",
+    "zh-CN": "La Ilman 美味的林德斯特罗姆牛排，配以焦糖洋葱和棕色酱汁"
+  },
   "Ladatut ranskalaiset (limemajoneesi, marinoitu sipuli, jalapeno ja cheddarkastike)": {
     "en": "French fries with toppings (lime mayonnaise, pickled onions, jalapeño, and cheddar sauce)",
     "es": "Patatas fritas con guarnición (mayonesa de lima, cebolla encurtida, jalapeño y salsa de cheddar)",
@@ -2693,6 +2808,11 @@
     "en": "Potato wedges",
     "es": "Patatas en rodajas",
     "zh-CN": "条状土豆"
+  },
+  "Lapset mukaan töihin päivä!": {
+    "en": "Take Your Kids to Work Day!",
+    "es": "¡Día de «Lleva a tus hijos al trabajo»!",
+    "zh-CN": "“带孩子上班日”！"
   },
   "Lasagne": {
     "en": "Lasagna",
@@ -2739,6 +2859,11 @@
     "es": "Sopa de calabaza moscada, suave y picante",
     "zh-CN": "温和而辛辣的麝香南瓜汤"
   },
+  "Lempeäntulinen kurpitsa-kookoskeitto": {
+    "en": "Mild Pumpkin-Coconut Soup",
+    "es": "Sopa suave de calabaza y coco",
+    "zh-CN": "口感温和的南瓜椰子汤"
+  },
   "Lempeää maa-artisokkakeittoa ja paahdettuja kurpitsansiemeniä": {
     "en": "Mild Jerusalem artichoke soup with toasted pumpkin seeds",
     "es": "Sopa suave de alcachofa de tierra y semillas de calabaza tostadas",
@@ -2769,6 +2894,11 @@
     "es": "Arroz limero y judías al ajillo",
     "zh-CN": "酸糯米饭配蒜香四季豆"
   },
+  "Linssejä sekä tofua pehmeässä kookos-tomaattikastikkeessa \"Shahi paneer\"": {
+    "en": "Lentils and tofu in a creamy coconut-tomato sauce, \"Shahi paneer\"",
+    "es": "Lentejas y tofu en una suave salsa de coco y tomate «Shahi paneer»",
+    "zh-CN": "扁豆和豆腐配柔滑的椰子番茄酱——“沙希帕尼尔”"
+  },
   "Linssikasvismuhennoksella täytetyt paprikat": {
     "en": "Peppers Stuffed with a Lentil Vegetable Stew",
     "es": "Pimientos rellenos de guiso de lentejas",
@@ -2778,6 +2908,11 @@
     "en": "Plus nachos, chipotle mayonnaise, pico de gallo salsa, roasted bell peppers and onions, and jalapeños",
     "es": "Además, nachos, mayonesa de chipotle, salsa pico de gallo, pimientos y cebollas salteados y jalapeños",
     "zh-CN": "此外还有玉米片、奇波特酱、皮科德加洛莎莎酱、彩椒洋葱炒菜和墨西哥辣椒"
+  },
+  "Loaded fries cheddarkastiketta, marinoitua punasipuli, valkosipulimajoneesia, chiliä, sekä kevätsipulia": {
+    "en": "Loaded fries with cheddar sauce, marinated red onion, garlic mayonnaise, chili, and green onions",
+    "es": "Patatas fritas con salsa de cheddar, cebolla roja marinada, mayonesa de ajo, chile y cebolleta",
+    "zh-CN": "加料薯条：切达奶酪酱、腌红洋葱、大蒜蛋黄酱、辣椒以及葱花"
   },
   "Loaded-bataattivuoka mustapapua, jalapenoa ja nachoa": {
     "en": "Loaded Sweet Potato Casserole with Black Beans, Jalapeños, and Nachos",
@@ -3009,6 +3144,11 @@
     "es": "El sueño del mango y la lima",
     "zh-CN": "芒果青柠之梦"
   },
+  "Mango-passion-limettiunelmaa": {
+    "en": "Mango-Passion Fruit-Lime Dream",
+    "es": "Un sueño de mango, maracuyá y lima",
+    "zh-CN": "芒果-百香果-青柠之梦"
+  },
   "Mangorahka": {
     "en": "Mango Puree",
     "es": "Mangorahka",
@@ -3059,6 +3199,11 @@
     "es": "Crema de limón y frutos del bosque",
     "zh-CN": "浆果柠檬奶酱"
   },
+  "Marjapiirakka ja vaniljakastike": {
+    "en": "Berry Pie with Vanilla Sauce",
+    "es": "Tarta de frutos del bosque y salsa de vainilla",
+    "zh-CN": "浆果派配香草酱"
+  },
   "Marjapiirakkaa ja vaniljakastiketta": {
     "en": "Berry Pie and Vanilla Sauce",
     "es": "Tarta de frutos del bosque y salsa de vainilla",
@@ -3098,6 +3243,11 @@
     "en": "Tomato and Basil Soup Flavored with Mascarpone",
     "es": "Sopa de tomate y albahaca con mascarpone",
     "zh-CN": "马斯卡彭奶酪风味番茄罗勒汤"
+  },
+  "Mascarponella maustettua kasvissosekeitto sekä paahdettuja siemeniä": {
+    "en": "Vegetable puree soup flavored with mascarpone and toasted seeds",
+    "es": "Sopa de verduras con mascarpone y semillas tostadas",
+    "zh-CN": "加入马斯卡彭奶酪调味的蔬菜浓汤，配以烤籽"
   },
   "Mascarponella maustettua tomaattikeittoa": {
     "en": "Tomato Soup Flavored with Mascarpone",
@@ -3264,6 +3414,11 @@
     "es": "Pollo jugoso al parmesano con salsa de limón",
     "zh-CN": "鲜嫩多汁的帕尔马干酪鸡配柠檬酱"
   },
+  "Mehevää uunilohta piparjuuri-smetanakastikkeessa": {
+    "en": "Tender Oven-Baked Salmon in a Horseradish-Smetana Sauce",
+    "es": "Sujeta jugosa al horno con salsa de rábano picante y smetana",
+    "zh-CN": "鲜嫩多汁的烤三文鱼配辣根酸奶油酱"
+  },
   "Meillä leivottua toscapiirakkaa": {
     "en": "Homemade Tuscan pie",
     "es": "Tarta toscana hecha en casa",
@@ -3414,6 +3569,11 @@
     "es": "Sopa de guisantes frescos aromatizada con menta (",
     "zh-CN": "加入薄荷提味的新鲜豌豆汤（"
   },
+  "Miso-vehnänuudeleita": {
+    "en": "Miso Wheat Noodles",
+    "es": "Fideos de trigo con miso",
+    "zh-CN": "味噌小麦面"
+  },
   "Misokeittoa tofulla, herkkusienillä, riisinuudeleilla ja muilla lisukkeilla": {
     "en": "Miso soup with tofu, mushrooms, rice noodles, and other toppings",
     "es": "Sopa miso con tofu, setas, fideos de arroz y otros acompañamientos",
@@ -3458,6 +3618,11 @@
     "en": "Chicken au Gratin with Mozzarella in Tomato Sauce",
     "es": "Pollo gratinado con mozzarella en salsa de tomate",
     "zh-CN": "番茄酱焗马苏里拉奶酪鸡"
+  },
+  "Mummon lihapullat kermaisella paistinkastikkeella": {
+    "en": "Grandma's Meatballs with Creamy Gravy",
+    "es": "Albóndigas de la abuela con salsa cremosa para freír",
+    "zh-CN": "奶奶的肉丸配奶油煎汁"
   },
   "Mureaa porsaan niskaa mausteisessa tomaattikastikkeessa & paahdettua pekonia": {
     "en": "Tender pork neck in a spicy tomato sauce & crispy bacon",
@@ -3513,6 +3678,11 @@
     "en": "Black Pepper Tofu and Wok-Fried Vegetables",
     "es": "Tofu con pimienta negra y verduras al wok",
     "zh-CN": "黑胡椒豆腐配炒蔬菜"
+  },
+  "Mustikka-murupiirakkaa": {
+    "en": "Blueberry Crumb Pie",
+    "es": "Tarta de arándanos con migas",
+    "zh-CN": "蓝莓酥皮派"
   },
   "Mustikkapiirakka": {
     "en": "Blueberry Pie",
@@ -3614,6 +3784,11 @@
     "es": "Albóndigas de ternera con salsa de nata al coñac",
     "zh-CN": "白兰地奶油酱汁炖牛肉丸"
   },
+  "Naudanlihakebabia tomaattikastikkeessa": {
+    "en": "Beef kebab in tomato sauce",
+    "es": "Kebab de ternera con salsa de tomate",
+    "zh-CN": "番茄酱炖牛肉串"
+  },
   "Naudanlihapihvejä": {
     "en": "Beef steaks",
     "es": "Filetes de ternera",
@@ -3663,6 +3838,16 @@
     "en": "Apple-Oat Bake",
     "es": "Tarta de manzana y avena",
     "zh-CN": "苹果燕麦饼"
+  },
+  "Omena-kinuskirahka": {
+    "en": "Apple-Caramel Quark",
+    "es": "Cuarto de manzana con caramelo",
+    "zh-CN": "苹果焦糖酸奶"
+  },
+  "Omena-marjacrumble ja vaniljakastiketta": {
+    "en": "Apple-Berry Crumble with Vanilla Sauce",
+    "es": "Crumble de manzana y frutos del bosque con salsa de vainilla",
+    "zh-CN": "苹果浆果碎饼配香草酱"
   },
   "Omena-raparperikaurapaistos, vaniljavaahto": {
     "en": "Apple-Rhubarb-Oat Bake with Vanilla Mousse",
@@ -3754,6 +3939,11 @@
     "es": "Gyro de pollo asado",
     "zh-CN": "烤鸡肉吉罗斯"
   },
+  "Paahdettua kananpoikaa & limonellokastiketta": {
+    "en": "Roasted Chicken & Lemon Sauce",
+    "es": "Pollo asado con salsa de limoncillo",
+    "zh-CN": "烤小鸡 & 柠檬香草酱"
+  },
   "Paahdettua kananpoikaa ja neulapapuja Hoisin kastikkeessa": {
     "en": "Roasted Chicken and Green Beans in Hoisin Sauce",
     "es": "Pollo asado y judías verdes con salsa hoisin",
@@ -3809,6 +3999,11 @@
     "es": "Salmón a la plancha con salsa de eneldo y limón",
     "zh-CN": "香烤三文鱼配柠檬莳萝酱"
   },
+  "Paahdettua lohta & tzatzikia": {
+    "en": "Seared Salmon & Tzatziki",
+    "es": "Salmón a la plancha y tzatziki",
+    "zh-CN": "烤三文鱼配塔塔基酱"
+  },
   "Paahdettua lohta ja avocadokreemiä": {
     "en": "Seared Salmon and Avocado Cream",
     "es": "Salmón a la plancha y crema de aguacate",
@@ -3838,6 +4033,11 @@
     "en": "Grilled Salmon with Teriyaki Sauce",
     "es": "Salmón a la plancha con salsa teriyaki",
     "zh-CN": "烤鲑鱼配照烧酱"
+  },
+  "Paahdettua merilohta fermentoitu chili-hollandaisella": {
+    "en": "Seared salmon with fermented chili-Hollandaise sauce",
+    "es": "Salmón ahumado con salsa holandesa fermentada al chile",
+    "zh-CN": "烤海鲑配发酵辣椒荷兰酱"
   },
   "Paahdettua merilohta sitrus-valkoviini-hollandaise": {
     "en": "Seared Salmon with Citrus-White Wine Hollandaise Sauce",
@@ -3889,6 +4089,11 @@
     "es": "Patatas asadas y tubérculos con miel",
     "zh-CN": "烤土豆和蜂蜜胡萝卜"
   },
+  "Paahdettua perunaa/ Hiillostettua kaalia": {
+    "en": "Roasted Potatoes / Smoked Cabbage",
+    "es": "Patatas asadas / Col a la brasa",
+    "zh-CN": "烤土豆/炭烤卷心菜"
+  },
   "Paahdettua perunaa/ Kauden kasviksia": {
     "en": "Roasted Potatoes / Seasonal Vegetables",
     "es": "Patatas asadas / Verduras de temporada",
@@ -3898,6 +4103,11 @@
     "en": "Roasted Potatoes/Rice",
     "es": "Patatas asadas/Arroz",
     "zh-CN": "烤土豆/米饭"
+  },
+  "Paahdettua porsaan grillikylkeä ponzu-granaattiomena glaseerauksella": {
+    "en": "Roasted Pork Ribs with a Ponzu-Pomegranate Glaze",
+    "es": "Costillas de cerdo a la parrilla con glaseado de ponzu y granada",
+    "zh-CN": "烤猪肋排配柚子汁石榴酱"
   },
   "Paahdettua porsaan grillikylkeä ponzu-veriappelsiini glaseerauksella": {
     "en": "Roasted Pork Ribs with a Ponzu-Blood Orange Glaze",
@@ -3959,6 +4169,11 @@
     "es": "Tofu asado y boniato con salsa de curry verde",
     "zh-CN": "绿咖喱酱汁焗豆腐配红薯"
   },
+  "Paahdettua tofua ja tuoreita kasviksia sitruunapestolla": {
+    "en": "Seared Tofu and Fresh Vegetables with Lemon Pesto",
+    "es": "Tofu a la plancha con verduras frescas y pesto de limón",
+    "zh-CN": "烤豆腐配新鲜蔬菜和柠檬青酱"
+  },
   "Paahdettua tofua teriyakikastikkeella": {
     "en": "Seared Tofu with Teriyaki Sauce",
     "es": "Tofu a la plancha con salsa teriyaki",
@@ -3979,6 +4194,11 @@
     "es": "Patatas asadas con hierbas",
     "zh-CN": "香烤香草土豆"
   },
+  "Paahdettuja kasviksia sekä maissia": {
+    "en": "Roasted vegetables and corn",
+    "es": "Verduras asadas y maíz",
+    "zh-CN": "烤蔬菜和玉米"
+  },
   "Paahdettuja lohkoperunoita/ Syysjuureksia": {
     "en": "Roasted Potato Wedges / Fall Root Vegetables",
     "es": "Patatas asadas en gajos / Verduras de otoño",
@@ -3998,6 +4218,11 @@
     "en": "Roasted potatoes / rice / roasted vegetables",
     "es": "Patatas asadas / arroz / verduras asadas",
     "zh-CN": "烤土豆 / 米饭 / 烤蔬菜"
+  },
+  "Paahdettuja perunoita ja baby pinaattia": {
+    "en": "Roasted potatoes and baby spinach",
+    "es": "Patatas asadas y espinacas baby",
+    "zh-CN": "烤土豆和嫩菠菜"
   },
   "Paahdettuja perunoita juustokuorrutteella": {
     "en": "Roasted Potatoes with Cheese Crust",
@@ -4033,6 +4258,11 @@
     "en": "Roasted Root Vegetables",
     "es": "Verduras asadas",
     "zh-CN": "烤根茎类蔬菜"
+  },
+  "Paahdetut parmesanperunat": {
+    "en": "Roasted Parmesan Potatoes",
+    "es": "Patatas al horno con parmesano",
+    "zh-CN": "烤帕尔马干酪土豆"
   },
   "Paahdetut perunat": {
     "en": "Roasted Potatoes",
@@ -4084,10 +4314,20 @@
     "es": "Salmón a la plancha con salsa de langosta",
     "zh-CN": "香煎三文鱼配龙虾酱"
   },
+  "Paistettua munakoisoa kikherneillä & tahinikastiketta": {
+    "en": "Sautéed Eggplant with Chickpeas & Tahini Sauce",
+    "es": "Berenjenas asadas con garbanzos y salsa de tahini",
+    "zh-CN": "香煎茄子配鹰嘴豆和芝麻酱汁"
+  },
   "Paistettua puna-ahventa hollandaise -kastikkeessa": {
     "en": "Pan-Fried Red Perch with Hollandaise Sauce",
     "es": "Perca roja frita con salsa holandesa",
     "zh-CN": "荷兰酱煎红鲈鱼"
+  },
+  "Paistettua päivän kalaa kaprisvoilla": {
+    "en": "Pan-fried fish of the day with caper butter",
+    "es": "Pescado del día frito con mantequilla de alcaparras",
+    "zh-CN": "配以酸豆黄油的当日鲜鱼煎菜"
   },
   "Paistettua riisiä": {
     "en": "Fried rice",
@@ -4128,6 +4368,11 @@
     "en": "Sautéed Vegetables / Jasmine Rice",
     "es": "Verduras salteadas / Arroz jazmín",
     "zh-CN": "炒蔬菜/茉莉香米"
+  },
+  "Paistettuja perunoita": {
+    "en": "Fried Potatoes",
+    "es": "Patatas fritas",
+    "zh-CN": "炸土豆"
   },
   "Paistettuja perunoita ja tuoreita yrttejä": {
     "en": "Roasted potatoes and fresh herbs",
@@ -4294,6 +4539,11 @@
     "es": "Pollo a la plancha, tomates cherry asados, queso feta y aceite de hierbas",
     "zh-CN": "香煎小鸡块、烤樱桃番茄、菲达奶酪和香草油"
   },
+  "Pariloituja porsaan grillipihvejä": {
+    "en": "Grilled Pork Chops",
+    "es": "Filetes de cerdo a la parrilla",
+    "zh-CN": "香煎猪排"
+  },
   "Parmesan gratinoitua kananpoikaa ja tuoretta basilikaa": {
     "en": "Chicken with Parmesan Gratin and Fresh Basil",
     "es": "Pollo gratinado con parmesano y albahaca fresca",
@@ -4313,6 +4563,11 @@
     "en": "Parmesantomua",
     "es": "Huevo a la parmesana",
     "zh-CN": "帕尔梅桑托穆阿"
+  },
+  "Parmigiana di melanzane – Parmesaani-munakoisovuokaa": {
+    "en": "Parmigiana di melanzane – Eggplant Casserole with Parmesan",
+    "es": "Parmigiana di melanzane – Gratinado de berenjenas al parmesano",
+    "zh-CN": "帕尔米贾纳茄子——帕尔马干酪茄子烤盘"
   },
   "Parsakaali västerbotten gratiinia & dijon kastiketta": {
     "en": "Broccoli Västerbotten Gratin & Dijon Sauce",
@@ -4494,6 +4749,11 @@
     "es": "Pasta con espinacas y ricotta – Pasta con espinacas y ricotta",
     "zh-CN": "菠菜和里科塔奶酪意面 – 菠菜里科塔奶酪意面"
   },
+  "Pasta incasiata – Uunipastaa jauhelihalla ja Provolone-juustolla": {
+    "en": "Pasta Incasiata – Baked Pasta with Ground Meat and Provolone Cheese",
+    "es": "Pasta incasiata – Pasta al horno con carne picada y queso provolone",
+    "zh-CN": "Pasta incasiata——烤箱版意面配肉末和普罗伏洛内奶酪"
+  },
   "Pasta puttanesca – Tomaattipastaa oliiveilla, anjoviksella ja kapriksella": {
     "en": "Pasta alla puttanesca – Tomato pasta with olives, anchovies, and capers",
     "es": "Pasta a la puttanesca: pasta con tomate, aceitunas, anchoas y alcaparras",
@@ -4674,6 +4934,11 @@
     "es": "Persico rosso al vino blanco – Lubina roja con salsa de vino blanco",
     "zh-CN": "白葡萄酒红鲈鱼——红鲈鱼配白葡萄酒酱汁"
   },
+  "Persico rosso con datterini e timo – Puna-ahventa kirsikkatomaateilla ja timjamilla": {
+    "en": "Red Perch with Datterini Tomatoes and Thyme – Red Perch with Cherry Tomatoes and Thyme",
+    "es": "Persico rosso con datterini y tomillo – Perca roja con tomates cherry y tomillo",
+    "zh-CN": "红鲈配樱桃番茄和百里香 – 红鲈配樱桃番茄和百里香"
+  },
   "Persico rosso impanato con salsa tartar del padre – Papan paneroitua puna-ahventa & tartar-kastiketta": {
     "en": "Breaded Red Perch with Dad's Tartar Sauce – Dad's Breaded Red Perch & Tartar Sauce",
     "es": "Perca roja empanada con salsa tártara de papá – Perca roja empanada de papá y salsa tártara",
@@ -4814,6 +5079,11 @@
     "es": "Pesce impanato e salsa tartara – Pescado empanado y salsa tártara",
     "zh-CN": "面包屑炸鱼配塔塔酱 – 面包屑炸鱼 & 塔塔酱"
   },
+  "Pesce in crosta di mandorla – Pangasius-kalaa mantelilla": {
+    "en": "Pesce in crosta di mandorla – Pangasius with almonds",
+    "es": "Pesce in crosta di mandorla – Pangasius con almendra",
+    "zh-CN": "杏仁脆皮鱼——杏仁裹鲶鱼"
+  },
   "Pesche impanato e salsa tartara – Paneroitua kalaa & tartar-kastiketta": {
     "en": "Pesce impanato e salsa tartara – Breaded fish & tartar sauce",
     "es": "Pesche impanato e salsa tartara – Pescado empanado y salsa tártara",
@@ -4824,6 +5094,11 @@
     "es": "Patatas al pesto con cítricos",
     "zh-CN": "香蒜酱柑橘味土豆"
   },
+  "Pestokanaa, mozzarellaa sekä babypinaattia": {
+    "en": "Chicken, mozzarella, and baby spinach",
+    "es": "Pollo asado, mozzarella y espinacas baby",
+    "zh-CN": "香草鸡、马苏里拉奶酪和嫩菠菜"
+  },
   "Pestolla gratinoidut perunat": {
     "en": "Potatoes au Gratin with Pesto",
     "es": "Patatas gratinadas con pesto",
@@ -4833,6 +5108,11 @@
     "en": "Mashed Potatoes with Herbs",
     "es": "Puré de patatas con sal",
     "zh-CN": "香草土豆泥"
+  },
+  "Pestossa pyöriteltyä kananpoikaa basilika-tomaattikastikkeella": {
+    "en": "Chicken Tossed in Pesto with Basil-Tomato Sauce",
+    "es": "Pollo a la pesto con salsa de albahaca y tomate",
+    "zh-CN": "用罗勒番茄酱拌制的佩斯托风味小鸡块"
   },
   "Pho-keittoa ja lisukkeina nuudelia, sieniä, korianteria, ituja, kevätsipulia, kananmunaa": {
     "en": "Pho soup with noodles, mushrooms, cilantro, sprouts, scallions, and an egg on the side",
@@ -4908,6 +5188,11 @@
     "en": "Spinach-based vegan fresh pasta lasagna with goat cheese mousse",
     "es": "Lasaña de pasta fresca vegetal con espinacas y mousse de queso de cabra",
     "zh-CN": "菠菜素食千层面配新鲜意面和山羊奶酪慕斯"
+  },
+  "Pippuroitua yön yli haudutettua porsasta & rosmariinikastiketta": {
+    "en": "Pepper-seasoned pork, slow-cooked overnight, with rosemary sauce",
+    "es": "Cochinillo adobado con pimienta y cocido a fuego lento durante toda la noche, con salsa de romero",
+    "zh-CN": "撒上胡椒、炖了一整夜的猪肉配迷迭香酱汁"
   },
   "Piri-piri kanaa & pikkelöityä punasipulia – Paprika-chili marinoitua kanaa & pikkelöityä punasipulia": {
     "en": "Piri-piri Chicken & Pickled Red Onions – Paprika-Chili Marinated Chicken & Pickled Red Onions",
@@ -4998,6 +5283,11 @@
     "en": "Pollo ai peperoni – Chicken with Bell Pepper Sauce",
     "es": "Pollo ai peperoni – Pollo con salsa de pimientos",
     "zh-CN": "Pollo ai peperoni——辣椒酱鸡肉"
+  },
+  "Pollo ai peperoni – Paprikakanaa": {
+    "en": "Pollo ai peperoni – Chicken with Bell Peppers",
+    "es": "Pollo ai peperoni – Pollo con pimientos",
+    "zh-CN": "Pollo ai peperoni——彩椒鸡"
   },
   "Pollo al gorgonzola – Kanaa gorgonzola -juustolla": {
     "en": "Pollo al gorgonzola – Chicken with Gorgonzola Cheese",
@@ -5219,6 +5509,11 @@
     "es": "Filetes de solomillo de cerdo",
     "zh-CN": "猪里脊肉片"
   },
+  "Porsaan ulkofilettä \"Piccata\" italialaisittain sitruuna-kapriskastikkeessa": {
+    "en": "Italian-style \"Piccata\" Pork Tenderloin in Lemon-Capers Sauce",
+    "es": "Filete de lomo de cerdo «Piccata» al estilo italiano con salsa de limón y capperas",
+    "zh-CN": "意式“皮卡塔”猪里脊，配柠檬酸豆酱汁"
+  },
   "Porsaan ulkofilettä tummassa rosmariinikastikkeessa": {
     "en": "Pork tenderloin in a rich rosemary sauce",
     "es": "Filete exterior de cerdo en salsa oscura de romero",
@@ -5284,10 +5579,20 @@
     "es": "Bao Bun de ternera desmenuzada",
     "zh-CN": "撕肉包子"
   },
+  "Pulled pork": {
+    "en": "Pulled pork",
+    "es": "Carne de cerdo desmenuzada",
+    "zh-CN": "叉烧肉"
+  },
   "Pulled vegeä Buffalon style": {
     "en": "Buffalo-Style Pulled Veggie",
     "es": "Verduras desmenuzadas al estilo Buffalo",
     "zh-CN": "布法罗风味素肉丝"
+  },
+  "Pulled vegeä ja kasviksia ponzu-granaattiomena glaseerauksella": {
+    "en": "Pulled vegetables with a ponzu-pomegranate glaze",
+    "es": "Vegetales desmenuzados y verduras con glaseado de ponzu y granada",
+    "zh-CN": "素肉丝配蔬菜，淋上柚子汁石榴酱汁"
   },
   "Pulled vegeä ja kasviksia ponzu-veriappelsiini glaseerauksella": {
     "en": "Pulled vegetables with a ponzu-blood orange glaze",
@@ -5404,6 +5709,11 @@
     "es": "Filetes de remolacha y halloumi – con mayonesa de hierbas y limón",
     "zh-CN": "红菜头哈鲁米奶酪排——配香草柠檬蛋黄酱"
   },
+  "Punajuuri-halloumvuoka & omenakompottia": {
+    "en": "Beet and Halloumi Casserole & Apple Compote",
+    "es": "Gratinado de remolacha y halloumi con compota de manzana",
+    "zh-CN": "红菜头哈卢姆烤盘配苹果蜜饯"
+  },
   "Punajuuri-ja porkkanapyöryköitä": {
     "en": "Beet and Carrot Patties",
     "es": "Bolas de remolacha y zanahoria",
@@ -5434,6 +5744,11 @@
     "es": "Filetes de remolacha con queso feta y salsa de yogur",
     "zh-CN": "红菜头肉饼配菲达奶酪碎和酸奶酱"
   },
+  "Punajuuripyöryköitä, hernehummusta, sitruunatahinikastiketta": {
+    "en": "Beet balls, pea hummus, lemon-tahini sauce",
+    "es": "Bollitos de remolacha, hummus de guisantes, salsa de tahini al limón",
+    "zh-CN": "红菜头球、豌豆鹰嘴豆泥、柠檬塔希尼酱"
+  },
   "Puolukka-valkosuklaamoussea": {
     "en": "Lingonberry and White Chocolate Mousse",
     "es": "Mousse de chocolate blanco con arándanos rojos",
@@ -5443,6 +5758,11 @@
     "en": "Lingonberry Chicken with Mascarpone Mousse",
     "es": "Pollo al arándano rojo con espuma de mascarpone",
     "zh-CN": "越橘鸡配马斯卡彭奶冻"
+  },
+  "Puutarhurin kasvispihvit": {
+    "en": "The Gardener's Veggie Burgers",
+    "es": "Hamburguesas de verduras del jardinero",
+    "zh-CN": "园丁的蔬菜汉堡"
   },
   "Pähkinäinen ja mausteinen ja Dukkah -kana": {
     "en": "Nutty, Spicy, and Dukkah Chicken",
@@ -5589,6 +5909,11 @@
     "es": "Salsa «Ranch»",
     "zh-CN": "牧场酱汁"
   },
+  "Ranskalainen sipulikeitto sekä krutonkeja": {
+    "en": "French onion soup and croutons",
+    "es": "Sopa de cebolla francesa y picatostes",
+    "zh-CN": "法式洋葱汤配法式面包丁"
+  },
   "Ranskalaiset perunat": {
     "en": "French fries",
     "es": "Patatas a la francesa",
@@ -5598,6 +5923,11 @@
     "en": "French-Style / Herb Rice",
     "es": "Arroz a la francesa / Arroz con hierbas",
     "zh-CN": "法式/香草烩饭"
+  },
+  "Ranskalaisia/dippejä": {
+    "en": "French fries/dips",
+    "es": "Palitos de pan/salsas",
+    "zh-CN": "法式面包/蘸酱"
   },
   "Raparperipiirakkaa ja vaniljavaahtoa": {
     "en": "Rhubarb pie and vanilla whipped cream",
@@ -5789,6 +6119,11 @@
     "es": "Crujientes bolitas de falafel con verduras asadas y mayonesa de jengibre",
     "zh-CN": "酥脆的法拉费丸子、烤蔬菜以及姜味蛋黄酱"
   },
+  "Rapeat porsaanleikkeet bearnaisemajoneesi": {
+    "en": "Crispy Pork Cutlets with Béarnaise Mayonnaise",
+    "es": "Tiras de cerdo crujientes con mayonesa bearnesa",
+    "zh-CN": "香脆猪排配贝阿恩酱"
+  },
   "Rapeata puna-ahventa & tartarkastiketta – Paneroitua puna-ahventa & tartarkastiketta": {
     "en": "Crispy Red Perch & Tartar Sauce – Breaded Red Perch & Tartar Sauce",
     "es": "Perca roja crujiente con salsa tártara – Perca roja empanada con salsa tártara",
@@ -5823,6 +6158,11 @@
     "en": "Crispy Veggie Patties",
     "es": "Hamburguesas crujientes de verduras",
     "zh-CN": "香脆蔬菜饼"
+  },
+  "Rapeita kasvispihvejä ja pestojogurttia": {
+    "en": "Crispy Veggie Patties and Pesto Yogurt",
+    "es": "Hamburguesas crujientes de verduras y yogur al pesto",
+    "zh-CN": "香脆蔬菜饼配罗勒酸奶"
   },
   "Rapeita kasvispihvejä ja sitrus-jogurttikastike": {
     "en": "Crispy Vegetable Patties with Citrus-Yogurt Sauce",
@@ -5894,6 +6234,11 @@
     "es": "Raviolis de ricotta y espinacas con mantequilla y salvia",
     "zh-CN": "黄油鼠尾草酱烩瑞可塔奶酪菠菜意式饺子 – 菠菜瑞可塔奶酪意式饺子配鼠尾草黄油酱"
   },
+  "Ravioli di spinaci con olio al tartufo – Pinaattiravioleja tryffeliöljyssä": {
+    "en": "Spinach Ravioli with Truffle Oil – Spinach Ravioli in Truffle Oil",
+    "es": "Raviolis de espinacas con aceite de trufa – Raviolis de espinacas con aceite de trufa",
+    "zh-CN": "菠菜意式饺配松露油 – 菠菜意式饺配松露油"
+  },
   "Remouladea New Orleansin tapaan": {
     "en": "New Orleans-Style Remoulade",
     "es": "Remoulade al estilo de Nueva Orleans",
@@ -5918,6 +6263,11 @@
     "en": "Rigatoni con pancetta e panna – Rigatoni with a creamy bacon sauce",
     "es": "Rigatoni con panceta y nata – Pasta rigatoni con salsa cremosa de panceta",
     "zh-CN": "Rigatoni con pancetta e panna——配奶油培根酱的里加托尼意面"
+  },
+  "Riisi": {
+    "en": "Rice",
+    "es": "Arroz",
+    "zh-CN": "大米"
   },
   "Riisiä": {
     "en": "Rice",
@@ -6059,6 +6409,11 @@
     "es": "Puré de patatas con mantequilla dorada / Cuscús verde",
     "zh-CN": "用焦黄黄油调味的土豆泥/ 绿色库斯库斯"
   },
+  "Ruskistetulla voilla maustettua perunamuusia/Riisiä": {
+    "en": "Mashed potatoes seasoned with browned butter / Rice",
+    "es": "Puré de patatas sazonado con mantequilla dorada / Arroz",
+    "zh-CN": "用焦黄黄油调味的土豆泥/米饭"
+  },
   "Ruskistetulla voilla maustettuja perunoita /Kauden kasviksia": {
     "en": "Potatoes seasoned with browned butter / Seasonal vegetables",
     "es": "Patatas sazonadas con mantequilla dorada / Verduras de temporada",
@@ -6108,6 +6463,11 @@
     "en": "Salmone alla crema – Salmon in a Cream Sauce",
     "es": "Salmone alla crema – Salmón con salsa de nata",
     "zh-CN": "Salmone alla crema——奶油酱鲑鱼"
+  },
+  "Salmone con glassa balsamica e miele – Lohta balsamicolla & hunajalla": {
+    "en": "Salmon with Balsamic Glaze and Honey – Salmon with Balsamic Vinegar & Honey",
+    "es": "Salmón con glaseado de vinagre balsámico y miel – Salmón con vinagre balsámico y miel",
+    "zh-CN": "香醋蜂蜜鲑鱼 – 香醋蜂蜜鲑鱼"
   },
   "Salmone in crosta di erbe e senape – Yrtti-sinappilohta": {
     "en": "Salmon in a Herb and Mustard Crust – Herb and Mustard Salmon",
@@ -6188,6 +6548,11 @@
     "en": "Smoked Salmon Pasta & Parmesan",
     "es": "Pasta con salmón ahumado y parmesano",
     "zh-CN": "烟熏三文鱼意面配帕尔马干酪"
+  },
+  "Savulohikeitto": {
+    "en": "Smoked Salmon Soup",
+    "es": "Sopa de salmón ahumado",
+    "zh-CN": "烟熏鲑鱼汤"
   },
   "Savulohipasta": {
     "en": "Smoked Salmon Pasta",
@@ -6589,6 +6954,11 @@
     "es": "Tofu pegajoso con salsa de chile",
     "zh-CN": "蜜汁豆腐配辣椒酱"
   },
+  "Suklaa-mariannemoussea": {
+    "en": "Chocolate-Marianne Mousse",
+    "es": "Mousse de chocolate y marianne",
+    "zh-CN": "巧克力玛丽安慕斯"
+  },
   "Suklaamousse": {
     "en": "Chocolate Mousse",
     "es": "Mousse de chocolate",
@@ -6658,6 +7028,11 @@
     "en": "Tacchino cordon bleu – Turkey cordon bleu",
     "es": "Pavo cordon bleu – Pavo cordon bleu",
     "zh-CN": "Tacchino cordon bleu – 火鸡香肠卷"
+  },
+  "Taco-maustettua jauhelihaa Mexicolaisittain": {
+    "en": "Mexican-Style Taco-Seasoned Ground Meat",
+    "es": "Carne picada sazonada al estilo mexicano para tacos",
+    "zh-CN": "墨西哥风味的塔可调味肉末"
   },
   "Tacoriisiä ja maissiribsejä": {
     "en": "Tacori and corn ribs",
@@ -6814,6 +7189,11 @@
     "es": "Calle Televisio 11, 00240 Helsinki",
     "zh-CN": "Televisiokatu 11, 00240 赫尔辛基"
   },
+  "Tempeh con verdure – Tempehiä vihanneksilla": {
+    "en": "Tempeh with Vegetables – Tempeh with Vegetables",
+    "es": "Tempeh con verduras – Tempeh con verduras",
+    "zh-CN": "蔬菜豆豉——豆豉配蔬菜"
+  },
   "Tempurapaneroitua turskaa ja tillimajoneesia": {
     "en": "Tempura-Battered Cod with Dill Mayonnaise",
     "es": "Bacalao rebozado al estilo Tempura con mayonesa de eneldo",
@@ -6954,6 +7334,11 @@
     "es": "Tofu con alubias – Tofu y alubias",
     "zh-CN": "豆腐配豆子——豆腐与豆子"
   },
+  "Tofu crunchwrapit": {
+    "en": "Tofu Crunch Wraps",
+    "es": "Crunchwraps de tofu",
+    "zh-CN": "脆皮豆腐卷"
+  },
   "Tofu di mare – Merellistä tofua": {
     "en": "Tofu di mare – Seafood-style tofu",
     "es": "Tofu di mare – Tofu con sabor a mar",
@@ -7003,6 +7388,11 @@
     "en": "Tofu and Vegetables in an Apple-Flavored BBQ Sauce",
     "es": "Tofu y verduras con salsa barbacoa con sabor a manzana",
     "zh-CN": "豆腐和蔬菜配苹果味烧烤酱"
+  },
+  "Tofua ja kasviksia punaisessa kookoscurrykastikkeessa": {
+    "en": "Tofu and Vegetables in a Red Coconut Curry Sauce",
+    "es": "Tofu y verduras en salsa de curry de coco rojo",
+    "zh-CN": "红椰浆咖喱酱炖豆腐和蔬菜"
   },
   "Tofua ja kasviksia raparperilla maustetussa BBQ -kastikkeessa": {
     "en": "Tofu and vegetables in a rhubarb-flavored BBQ sauce",
@@ -7054,6 +7444,11 @@
     "es": "Tofu con salsa vegana «marry me»",
     "zh-CN": "素食“嫁给我”酱汁配豆腐"
   },
+  "Tofulla, salsalla ja kasviksilla täytetyt paistetut tortillat": {
+    "en": "Baked tortillas stuffed with tofu, salsa, and vegetables",
+    "es": "Tortillas fritas rellenas de tofu, salsa y verduras",
+    "zh-CN": "填入豆腐、莎莎酱和蔬菜的烤玉米饼"
+  },
   "Tom Kha gai -thaimaalaista kanakeittoa": {
     "en": "Tom Kha Gai - Thai Chicken Soup",
     "es": "Tom Kha gai: sopa tailandesa de pollo",
@@ -7098,6 +7493,11 @@
     "en": "Tonkatsu dip",
     "es": "Salsa para tonkatsu",
     "zh-CN": "炸猪排蘸酱"
+  },
+  "Torta salata – Kasvispiirakkaa": {
+    "en": "Torta salata – Vegetable Pie",
+    "es": "Torta salata – Empanada de verduras",
+    "zh-CN": "Torta salata——蔬菜馅饼"
   },
   "Tortilla buffet!": {
     "en": "Tortilla buffet!",
@@ -7639,6 +8039,11 @@
     "es": "Verdure al forno – Verduras al horno",
     "zh-CN": "Verdure al forno – 烤蔬菜"
   },
+  "Vietnamilaisittain karamelli kananpoikaa": {
+    "en": "Vietnamese-Style Caramel Chicken",
+    "es": "Pollo al caramelo al estilo vietnamita",
+    "zh-CN": "越南风味焦糖小鸡"
+  },
   "Viipaleperunaa/ Ratatouille": {
     "en": "Sliced Potatoes / Ratatouille",
     "es": "Patatas en rodajas / Ratatouille",
@@ -7764,6 +8169,11 @@
     "es": "Costillas de cerdo muy hechas al estilo coreano «Bulgogi»",
     "zh-CN": "韩式“烤肉”——慢火炖制的猪肋排"
   },
+  "Yrteillä höystetyt falafelit ja punajuurihummusta": {
+    "en": "Falafels seasoned with herbs and beetroot hummus",
+    "es": "Falafels aderezados con hierbas y hummus de remolacha",
+    "zh-CN": "佐以香草的法拉费和红菜头鹰嘴豆泥"
+  },
   "Yrteillä ja valkosipulilla ryyditetty linssibolognese": {
     "en": "Lentil Bolognese Flavored with Herbs and Garlic",
     "es": "Boloñesa de lentejas aderezada con hierbas y ajo",
@@ -7853,6 +8263,11 @@
     "en": "Herb-Seasoned Potatoes",
     "es": "Patatas en gajos con hierbas",
     "zh-CN": "香草块状土豆"
+  },
+  "Yön yli haudutettua BBQ-sticky possua": {
+    "en": "Overnight-simmered BBQ sticky pork",
+    "es": "Cerdo a la barbacoa con salsa pegajosa, cocido a fuego lento durante toda la noche",
+    "zh-CN": "经过整夜炖煮的BBQ蜜汁猪肉"
   },
   "Yön yli haudutettua karamellipossua": {
     "en": "Caramel Pork Braised Overnight",
@@ -8074,6 +8489,16 @@
     "es": "salsa de guacamole",
     "zh-CN": "牛油果酱"
   },
+  "herneitä sekä remouladekastiketta": {
+    "en": "peas and remoulade sauce",
+    "es": "guisantes y salsa remoulade",
+    "zh-CN": "豌豆和雷穆拉德酱"
+  },
+  "hilloa": {
+    "en": "jam",
+    "es": "mermelada",
+    "zh-CN": "果酱"
+  },
   "hilloa ja vaniljavaahtoa": {
     "en": "jam and vanilla whipped cream",
     "es": "mermelada y crema de vainilla",
@@ -8183,6 +8608,11 @@
     "en": "vegetables and baby spinach",
     "es": "verduras y espinacas baby",
     "zh-CN": "蔬菜和嫩菠菜"
+  },
+  "kasviksia ja rucolaa": {
+    "en": "vegetables and arugula",
+    "es": "verduras y rúcula",
+    "zh-CN": "蔬菜和芝麻菜"
   },
   "kauden kasviksia": {
     "en": "seasonal vegetables",
@@ -8348,6 +8778,11 @@
     "en": "yogurt sauce flavored with mint",
     "es": "salsa de yogur aromatizada con menta",
     "zh-CN": "薄荷风味酸奶酱"
+  },
+  "mintulla maustettua turkkilaista jogurttia": {
+    "en": "Turkish yogurt flavored with mint",
+    "es": "yogur turco aromatizado con menta",
+    "zh-CN": "薄荷风味土耳其酸奶"
   },
   "murskattuja herneitä": {
     "en": "crushed peas",
@@ -8843,6 +9278,11 @@
     "en": "herb mayonnaise",
     "es": "mayonesa de hierbas",
     "zh-CN": "香草蛋黄酱"
+  },
+  "yrttimaustevoi": {
+    "en": "herb-flavored butter",
+    "es": "mantequilla con hierbas aromáticas",
+    "zh-CN": "香草调味黄油"
   },
   "yrttiöljyäM": {
     "en": "herbal oilM",

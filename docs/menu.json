@@ -1,8 +1,8 @@
 {
-  "week_start": "2026-11-09",
-  "generated_at_utc": "2026-11-09T08:02:04+00:00",
+  "week_start": "2026-11-16",
+  "generated_at_utc": "2026-11-16T06:38:56+00:00",
   "days": {
-    "2026-11-09": {
+    "2026-11-16": {
       "restaurants": {
         "akseli": {
           "closed": false,
@@ -14,67 +14,54 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Rapsakoita porsaanleikkeitä",
-                    "en": "Crispy Pork Chops",
-                    "es": "Tiras de cerdo crujientes",
-                    "zh-CN": "香脆猪排",
-                    "zh-TW": "香脆豬排"
+                    "fi": "Vietnamilaisittain karamelli kananpoikaa",
+                    "en": "Vietnamese-Style Caramel Chicken",
+                    "es": "Pollo al caramelo al estilo vietnamita",
+                    "zh-CN": "越南风味焦糖小鸡",
+                    "zh-TW": "越南風味焦糖小雞"
                   },
                   "tags": [
+                    "G",
+                    "KM",
                     "M"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "talon maustevoita",
-                    "en": "house herb butter",
-                    "es": "mantequilla de hierbas de la casa",
-                    "zh-CN": "招牌香草黄油",
-                    "zh-TW": "招牌香草黃油"
-                  },
-                  "tags": [
-                    "L"
-                  ],
-                  "price": null
-                },
-                {
-                  "name": {
-                    "fi": "Pariloitua kananpoikaa, paahdettua kirsikkatomaattia, feta-juustoa ja yrttiöljyä",
-                    "en": "Grilled chicken, roasted cherry tomatoes, feta cheese, and herb oil",
-                    "es": "Pollo a la plancha, tomates cherry asados, queso feta y aceite de hierbas",
-                    "zh-CN": "香煎小鸡块、烤樱桃番茄、菲达奶酪和香草油",
-                    "zh-TW": "香煎小雞塊、烤櫻桃番茄、菲達乳酪和香草油"
+                    "fi": "Paahdettua porsaan grillikylkeä ponzu-granaattiomena glaseerauksella",
+                    "en": "Roasted Pork Ribs with a Ponzu-Pomegranate Glaze",
+                    "es": "Costillas de cerdo a la parrilla con glaseado de ponzu y granada",
+                    "zh-CN": "烤猪肋排配柚子汁石榴酱",
+                    "zh-TW": "烤豬肋排配柚子汁石榴醬"
                   },
                   "tags": [
                     "G",
                     "KM",
-                    "L"
+                    "M"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Kermaperunoita",
-                    "en": "Creamy Potatoes",
-                    "es": "Patatas con nata",
-                    "zh-CN": "奶油土豆",
-                    "zh-TW": "奶油土豆"
+                    "fi": "Miso-vehnänuudeleita",
+                    "en": "Miso Wheat Noodles",
+                    "es": "Fideos de trigo con miso",
+                    "zh-CN": "味噌小麦面",
+                    "zh-TW": "味噌小麥面"
                   },
                   "tags": [
-                    "G",
-                    "KM",
-                    "L"
+                    "M"
                   ],
                   "price": null
                 },
                 {
                   "name": {
-                    "fi": "sitrus-kukkakaalia ja vuonankaalia",
-                    "en": "citrus cauliflower and river kale",
-                    "es": "coliflor cítrica y col de rabo",
-                    "zh-CN": "柑橘花椰菜和河边甘蓝",
-                    "zh-TW": "柑橘花椰菜和河邊甘藍"
+                    "fi": "paahdettuja kasviksia chiliöljyllä",
+                    "en": "roasted vegetables with chili oil",
+                    "es": "verduras asadas con aceite de chile",
+                    "zh-CN": "用辣椒油焗制的蔬菜",
+                    "zh-TW": "用辣椒油焗制的蔬菜"
                   },
                   "tags": [
                     "G",
@@ -85,11 +72,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Pulled vegeä, kasviksia, paahdettua kirsikkatomaattia ja yrttiöljyä",
-                    "en": "Pulled vegetables, roasted cherry tomatoes, and herb oil",
-                    "es": "Verduras desmenuzadas, verduras, tomates cherry asados y aceite de hierbas",
-                    "zh-CN": "素肉丝、蔬菜、烤樱桃番茄和香草油",
-                    "zh-TW": "素肉絲、蔬菜、烤櫻桃番茄和香草油"
+                    "fi": "Pulled vegeä ja kasviksia ponzu-granaattiomena glaseerauksella",
+                    "en": "Pulled vegetables with a ponzu-pomegranate glaze",
+                    "es": "Vegetales desmenuzados y verduras con glaseado de ponzu y granada",
+                    "zh-CN": "素肉丝配蔬菜，淋上柚子汁石榴酱汁",
+                    "zh-TW": "素肉絲配蔬菜，淋上柚子汁石榴醬汁"
                   },
                   "tags": [
                     "G",
@@ -100,13 +87,14 @@
                 },
                 {
                   "name": {
-                    "fi": "paahdettua sipulia",
-                    "en": "roasted onion",
-                    "es": "cebolla asada",
-                    "zh-CN": "炒洋葱",
-                    "zh-TW": "炒洋蔥"
+                    "fi": "paahdettuja siemeniä",
+                    "en": "roasted seeds",
+                    "es": "semillas tostadas",
+                    "zh-CN": "烤过的种子",
+                    "zh-TW": "烤過的種子"
                   },
                   "tags": [
+                    "G",
                     "M",
                     "Veg"
                   ],
@@ -119,11 +107,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Pehmeän savuista nauriskeittoa",
-                    "en": "Mild, Smoky Turnip Soup",
-                    "es": "Sopa de colinabo con un suave toque ahumado",
-                    "zh-CN": "烟熏味浓郁的芜菁汤",
-                    "zh-TW": "煙燻味濃郁的蕪菁湯"
+                    "fi": "Kermaista purjo-perunasosekeittoa",
+                    "en": "Creamy Leek and Potato Soup",
+                    "es": "Sopa cremosa de puerros y patatas",
+                    "zh-CN": "奶油洋葱土豆浓汤",
+                    "zh-TW": "奶油洋蔥土豆濃湯"
                   },
                   "tags": [
                     "G",
@@ -139,16 +127,14 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Pina Colada rahkaa",
-                    "en": "Pina Colada Quark",
-                    "es": "Yogur de piña colada",
-                    "zh-CN": "皮娜科拉达酸奶",
-                    "zh-TW": "皮娜科拉達酸奶"
+                    "fi": "Puolukka-valkosuklaamoussea",
+                    "en": "Lingonberry and White Chocolate Mousse",
+                    "es": "Mousse de chocolate blanco con arándanos rojos",
+                    "zh-CN": "越橘白巧克力慕斯",
+                    "zh-TW": "越橘白巧克力慕斯"
                   },
                   "tags": [
-                    "G",
-                    "KM",
-                    "L"
+                    "G"
                   ],
                   "price": null
                 }
@@ -166,38 +152,38 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Pinaatti-pesto pastaa ja paahdettua tofua",
-                    "en": "Spinach Pesto Pasta with Roasted Tofu",
-                    "es": "Pasta con pesto de espinacas y tofu a la plancha",
-                    "zh-CN": "菠菜青酱意面配烤豆腐",
-                    "zh-TW": "菠菜青醬意麵配烤豆腐"
+                    "fi": "Rapeita kasvispihvejä ja pestojogurttia",
+                    "en": "Crispy Veggie Patties and Pesto Yogurt",
+                    "es": "Hamburguesas crujientes de verduras y yogur al pesto",
+                    "zh-CN": "香脆蔬菜饼配罗勒酸奶",
+                    "zh-TW": "香脆蔬菜餅配羅勒酸奶"
                   },
                   "tags": [
+                    "G",
                     "Veg"
                   ],
                   "price": "14,80 €"
                 },
                 {
                   "name": {
-                    "fi": "Piri-piri kanaa ja raikasta jogurttikastiketta",
-                    "en": "Spicy chicken with fresh yogurt sauce",
-                    "es": "Pollo al piri-piri con salsa fresca de yogur",
-                    "zh-CN": "皮里皮里鸡配清爽酸奶酱",
-                    "zh-TW": "皮裡皮裡雞配清爽酸奶醬"
+                    "fi": "sitruskermaviilikastiketta",
+                    "en": "citrus sour cream sauce",
+                    "es": "salsa de crema agria y cítricos",
+                    "zh-CN": "柑橘酸奶油酱",
+                    "zh-TW": "柑橘酸奶油醬"
                   },
                   "tags": [
-                    "G",
                     "L"
                   ],
                   "price": "14,80 €"
                 },
                 {
                   "name": {
-                    "fi": "Mausteisia chorizopyöryköitä paprikakastikkeessa sekä paahdettua fetaa",
-                    "en": "Spicy chorizo meatballs in bell pepper sauce with toasted feta",
-                    "es": "Bocaditos de chorizo especiados en salsa de pimientos y queso feta tostado",
-                    "zh-CN": "香辣香肠丸配彩椒酱，佐以烤菲达奶酪",
-                    "zh-TW": "香辣香腸丸配彩椒醬，佐以烤菲達乳酪"
+                    "fi": "Kotimaista kanaa intialaisittain - Butter chicken",
+                    "en": "Finnish Chicken, Indian Style - Butter Chicken",
+                    "es": "Pollo finlandés al estilo indio: pollo al mantequilla",
+                    "zh-CN": "印度风味的本土鸡肉——黄油鸡",
+                    "zh-TW": "印度風味的本土雞肉——黃油雞"
                   },
                   "tags": [
                     "G",
@@ -223,11 +209,25 @@
                 },
                 {
                   "name": {
-                    "fi": "paahdettuja siemeniä",
-                    "en": "roasted seeds",
-                    "es": "semillas tostadas",
-                    "zh-CN": "烤过的种子",
-                    "zh-TW": "烤過的種子"
+                    "fi": "Cajunpaahdettua lohta",
+                    "en": "Cajun-Roasted Salmon",
+                    "es": "Salmón asado al estilo cajún",
+                    "zh-CN": "卡真风味烤三文鱼",
+                    "zh-TW": "卡真風味烤三文魚"
+                  },
+                  "tags": [
+                    "G",
+                    "M"
+                  ],
+                  "price": null
+                },
+                {
+                  "name": {
+                    "fi": "Paahdettua yrttiperunaa",
+                    "en": "Roasted Herbed Potatoes",
+                    "es": "Patatas asadas con hierbas",
+                    "zh-CN": "香烤香草土豆",
+                    "zh-TW": "香烤香草土豆"
                   },
                   "tags": [
                     "G",
@@ -237,11 +237,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Yrttiriisiä",
-                    "en": "Herb Rice",
-                    "es": "Arroz con hierbas",
-                    "zh-CN": "香草米饭",
-                    "zh-TW": "香草米飯"
+                    "fi": "Yrteillä maustettua basmatiriisiä",
+                    "en": "Basmati Rice Seasoned with Herbs",
+                    "es": "Arroz basmati sazonado con hierbas",
+                    "zh-CN": "香草调味的巴斯马蒂米饭",
+                    "zh-TW": "香草調味的巴斯馬蒂米飯"
                   },
                   "tags": [
                     "G",
@@ -256,11 +256,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Kasvissosekeittoa",
-                    "en": "Vegetable Soup",
-                    "es": "Sopa de verduras",
-                    "zh-CN": "蔬菜浓汤",
-                    "zh-TW": "蔬菜濃湯"
+                    "fi": "Tomaattinen linssikeitto",
+                    "en": "Tomato Lentil Soup",
+                    "es": "Sopa de lentejas con tomate",
+                    "zh-CN": "番茄扁豆汤",
+                    "zh-TW": "番茄扁豆湯"
                   },
                   "tags": [
                     "G",
@@ -275,11 +275,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Mangorahka",
-                    "en": "Mango Puree",
-                    "es": "Mangorahka",
-                    "zh-CN": "芒果奶酪",
-                    "zh-TW": "芒果乳酪"
+                    "fi": "Super hyvää Lakritsimoussea",
+                    "en": "Super Delicious Licorice Mousse",
+                    "es": "Mousse de regaliz súper rica",
+                    "zh-CN": "超级好吃的甘草慕斯",
+                    "zh-TW": "超級好吃的甘草慕斯"
                   },
                   "tags": [
                     "G",
@@ -301,11 +301,25 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Riistakäristystä",
-                    "en": "Game Stew",
-                    "es": "Salteado de caza",
-                    "zh-CN": "野味炒菜",
-                    "zh-TW": "野味炒菜"
+                    "fi": "Tofua ja kasviksia punaisessa kookoscurrykastikkeessa",
+                    "en": "Tofu and Vegetables in a Red Coconut Curry Sauce",
+                    "es": "Tofu y verduras en salsa de curry de coco rojo",
+                    "zh-CN": "红椰浆咖喱酱炖豆腐和蔬菜",
+                    "zh-TW": "紅椰漿咖哩醬燉豆腐和蔬菜"
+                  },
+                  "tags": [
+                    "G",
+                    "Veg"
+                  ],
+                  "price": "14,80 €"
+                },
+                {
+                  "name": {
+                    "fi": "Porsaan ulkofilettä \"Piccata\" italialaisittain sitruuna-kapriskastikkeessa",
+                    "en": "Italian-style \"Piccata\" Pork Tenderloin in Lemon-Capers Sauce",
+                    "es": "Filete de lomo de cerdo «Piccata» al estilo italiano con salsa de limón y capperas",
+                    "zh-CN": "意式“皮卡塔”猪里脊，配柠檬酸豆酱汁",
+                    "zh-TW": "意式“皮卡塔”豬裡脊，配檸檬酸豆醬汁"
                   },
                   "tags": [
                     "G",
@@ -315,29 +329,15 @@
                 },
                 {
                   "name": {
-                    "fi": "Mehevää kanaa mascarponella maustetussa tomaattikastikkeessa",
-                    "en": "Tender Chicken in a Mascarpone-Infused Tomato Sauce",
-                    "es": "Pollo jugoso en salsa de tomate aderezada con mascarpone",
-                    "zh-CN": "嫩滑鸡肉配马斯卡彭奶酪风味番茄酱",
-                    "zh-TW": "嫩滑雞肉配馬斯卡彭乳酪風味番茄醬"
+                    "fi": "Frittikanaa kenraali Tso´n tapaan sekä sweet chili-dippiä",
+                    "en": "General Tso's Fried Chicken with Sweet Chili Dip",
+                    "es": "Pollo frito al estilo del general Tso con salsa de chile dulce",
+                    "zh-CN": "左宗棠式炸鸡配甜辣椒蘸酱",
+                    "zh-TW": "左宗棠式炸雞配甜辣椒蘸醬"
                   },
                   "tags": [
                     "G",
-                    "L"
-                  ],
-                  "price": "14,80 €"
-                },
-                {
-                  "name": {
-                    "fi": "Soijasuikaleita ja okraa tomaattikastikkeessa",
-                    "en": "Soy strips and okra in tomato sauce",
-                    "es": "Tiras de soja y okra en salsa de tomate",
-                    "zh-CN": "番茄酱汁炖大豆条和秋葵",
-                    "zh-TW": "番茄醬汁燉大豆條和秋葵"
-                  },
-                  "tags": [
-                    "G",
-                    "Veg"
+                    "M"
                   ],
                   "price": "14,80 €"
                 }
@@ -359,25 +359,11 @@
                 },
                 {
                   "name": {
-                    "fi": "puolukkahilloa",
-                    "en": "lingonberry jam",
-                    "es": "mermelada de arándanos rojos",
-                    "zh-CN": "越橘果酱",
-                    "zh-TW": "越橘果醬"
-                  },
-                  "tags": [
-                    "G",
-                    "Veg"
-                  ],
-                  "price": null
-                },
-                {
-                  "name": {
-                    "fi": "Pehmeää perunamuusia",
-                    "en": "Creamy Mashed Potatoes",
-                    "es": "Puré de patatas suave",
-                    "zh-CN": "软糯土豆泥",
-                    "zh-TW": "軟糯土豆泥"
+                    "fi": "Paahdetut parmesanperunat",
+                    "en": "Roasted Parmesan Potatoes",
+                    "es": "Patatas al horno con parmesano",
+                    "zh-CN": "烤帕尔马干酪土豆",
+                    "zh-TW": "烤帕爾馬乾酪土豆"
                   },
                   "tags": [
                     "G",
@@ -387,27 +373,15 @@
                 },
                 {
                   "name": {
-                    "fi": "Couscous",
-                    "en": "Couscous",
-                    "es": "Cuscús",
-                    "zh-CN": "库斯库斯",
-                    "zh-TW": "庫斯庫斯"
+                    "fi": "Suklaa-mariannemoussea",
+                    "en": "Chocolate-Marianne Mousse",
+                    "es": "Mousse de chocolate y marianne",
+                    "zh-CN": "巧克力玛丽安慕斯",
+                    "zh-TW": "巧克力瑪麗安慕斯"
                   },
                   "tags": [
-                    "Veg"
-                  ],
-                  "price": null
-                },
-                {
-                  "name": {
-                    "fi": "Mini suklaapullia",
-                    "en": "Mini Chocolate Buns",
-                    "es": "Mini bollos de chocolate",
-                    "zh-CN": "迷你巧克力面包",
-                    "zh-TW": "迷你巧克力麵包"
-                  },
-                  "tags": [
-                    "Veg"
+                    "G",
+                    "VL"
                   ],
                   "price": null
                 }
@@ -418,15 +392,14 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Gorgonzolalla maustettua kukkakaalikeittoa",
-                    "en": "Cauliflower Soup Flavored with Gorgonzola",
-                    "es": "Sopa de coliflor con gorgonzola",
-                    "zh-CN": "戈贡佐拉奶酪风味花椰菜汤",
-                    "zh-TW": "戈貢佐拉乳酪風味花椰菜湯"
+                    "fi": "Mascarponella maustettua kasvissosekeitto sekä paahdettuja siemeniä",
+                    "en": "Vegetable puree soup flavored with mascarpone and toasted seeds",
+                    "es": "Sopa de verduras con mascarpone y semillas tostadas",
+                    "zh-CN": "加入马斯卡彭奶酪调味的蔬菜浓汤，配以烤籽",
+                    "zh-TW": "加入馬斯卡彭乳酪調味的蔬菜濃湯，配以烤籽"
                   },
                   "tags": [
-                    "G",
-                    "VL"
+                    "G"
                   ],
                   "price": "14,00 €"
                 }
@@ -504,11 +477,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Filetto di pangasio al aneto – Pangasiusfileetä tillikastikkeella",
-                    "en": "Pangasius Fillet with Dill – Pangasius fillet with dill sauce",
-                    "es": "Filete de pangasio con eneldo – Filete de pangasio con salsa de eneldo",
-                    "zh-CN": "莳萝风味鲶鱼柳——配莳萝酱的鲶鱼柳",
-                    "zh-TW": "蒔蘿風味鯰魚柳——配蒔蘿醬的鯰魚柳"
+                    "fi": "Arrosto di maiale alle erbe e vino bianco – Possua yrtti-valkoviinikastikkeessa",
+                    "en": "Roast Pork with Herbs and White Wine – Pork in a Herb and White Wine Sauce",
+                    "es": "Asado de cerdo con hierbas y vino blanco – Possua con salsa de hierbas y vino blanco",
+                    "zh-CN": "香草白葡萄酒烤猪肉——配香草白葡萄酒酱汁",
+                    "zh-TW": "香草白葡萄酒烤豬肉——配香草白葡萄酒醬汁"
                   },
                   "tags": [
                     "G",
@@ -518,25 +491,25 @@
                 },
                 {
                   "name": {
-                    "fi": "Maiale alla senape – Porsaan ulkofileetä sinappikastikkeella",
-                    "en": "Maiale alla senape – Pork tenderloin with mustard sauce",
-                    "es": "Maiale alla senape – Solomillo de cerdo con salsa de mostaza",
-                    "zh-CN": "Maiale alla senape——芥末酱烤猪里脊",
-                    "zh-TW": "Maiale alla senape——芥末醬烤豬裡脊"
+                    "fi": "Pollo ai peperoni – Paprikakanaa",
+                    "en": "Pollo ai peperoni – Chicken with Bell Peppers",
+                    "es": "Pollo ai peperoni – Pollo con pimientos",
+                    "zh-CN": "Pollo ai peperoni——彩椒鸡",
+                    "zh-TW": "Pollo ai peperoni——彩椒雞"
                   },
                   "tags": [
                     "G",
-                    "L"
+                    "M"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Tofu alla mediterranea – Tofua välimerelliseen tapaan",
-                    "en": "Tofu alla mediterranea – Tofu, Mediterranean-style",
-                    "es": "Tofu alla mediterranea – Tofu al estilo mediterráneo",
-                    "zh-CN": "地中海风味豆腐——地中海式豆腐",
-                    "zh-TW": "地中海風味豆腐——地中海式豆腐"
+                    "fi": "Tempeh con verdure – Tempehiä vihanneksilla",
+                    "en": "Tempeh with Vegetables – Tempeh with Vegetables",
+                    "es": "Tempeh con verduras – Tempeh con verduras",
+                    "zh-CN": "蔬菜豆豉——豆豉配蔬菜",
+                    "zh-TW": "蔬菜豆豉——豆豉配蔬菜"
                   },
                   "tags": [
                     "G",
@@ -558,24 +531,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Friteerattua kanaa ja dippibuffa",
-                    "en": "Deep-fried chicken and a dip bar",
-                    "es": "Pollo frito y bufé de salsas",
-                    "zh-CN": "炸鸡和蘸酱自助餐",
-                    "zh-TW": "炸雞和蘸醬自助餐"
-                  },
-                  "tags": [
-                    "M"
-                  ],
-                  "price": "14,00 €"
-                },
-                {
-                  "name": {
-                    "fi": "Paahdettua turskaa ja Sandefjordinkastiketta",
-                    "en": "Pan-fried cod with Sandefjord sauce",
-                    "es": "Bacalao asado con salsa de Sandefjord",
-                    "zh-CN": "烤鳕鱼配桑德菲尤德酱汁",
-                    "zh-TW": "烤鱈魚配桑德菲尤德醬汁"
+                    "fi": "Pestossa pyöriteltyä kananpoikaa basilika-tomaattikastikkeella",
+                    "en": "Chicken Tossed in Pesto with Basil-Tomato Sauce",
+                    "es": "Pollo a la pesto con salsa de albahaca y tomate",
+                    "zh-CN": "用罗勒番茄酱拌制的佩斯托风味小鸡块",
+                    "zh-TW": "用羅勒番茄醬拌制的佩斯托風味小雞塊"
                   },
                   "tags": [
                     "G",
@@ -585,24 +545,39 @@
                 },
                 {
                   "name": {
-                    "fi": "Paahdettua tofua teriyakikastikkeella",
-                    "en": "Seared Tofu with Teriyaki Sauce",
-                    "es": "Tofu a la plancha con salsa teriyaki",
-                    "zh-CN": "烤豆腐配照烧酱",
-                    "zh-TW": "烤豆腐配照燒醬"
+                    "fi": "Haudutettua puna-ahventa & valkoviinikastiketta",
+                    "en": "Braised Red Perch & White Wine Sauce",
+                    "es": "Perca roja guisada con salsa de vino blanco",
+                    "zh-CN": "炖红鲈鱼配白葡萄酒酱汁",
+                    "zh-TW": "燉紅鱸魚配白葡萄酒醬汁"
                   },
                   "tags": [
+                    "G",
+                    "L"
+                  ],
+                  "price": "14,00 €"
+                },
+                {
+                  "name": {
+                    "fi": "Paistettua munakoisoa kikherneillä & tahinikastiketta",
+                    "en": "Sautéed Eggplant with Chickpeas & Tahini Sauce",
+                    "es": "Berenjenas asadas con garbanzos y salsa de tahini",
+                    "zh-CN": "香煎茄子配鹰嘴豆和芝麻酱汁",
+                    "zh-TW": "香煎茄子配鷹嘴豆和芝麻醬汁"
+                  },
+                  "tags": [
+                    "G",
                     "Veg"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Paahdettua perunaa/Riisiä",
-                    "en": "Roasted Potatoes/Rice",
-                    "es": "Patatas asadas/Arroz",
-                    "zh-CN": "烤土豆/米饭",
-                    "zh-TW": "烤土豆/米飯"
+                    "fi": "Paahdettua perunaa/ Hiillostettua kaalia",
+                    "en": "Roasted Potatoes / Smoked Cabbage",
+                    "es": "Patatas asadas / Col a la brasa",
+                    "zh-CN": "烤土豆/炭烤卷心菜",
+                    "zh-TW": "烤土豆/炭烤捲心菜"
                   },
                   "tags": [],
                   "price": "14,00 €"
@@ -627,7 +602,7 @@
         }
       }
     },
-    "2026-11-10": {
+    "2026-11-17": {
       "restaurants": {
         "akseli": {
           "closed": false,
@@ -639,11 +614,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Merilohta fermentoidulla sitruuna-voikastikkeella ja katkaravuilla",
-                    "en": "Sea trout with fermented lemon-butter sauce and shrimp",
-                    "es": "Salmón del mar con salsa de mantequilla y limón fermentada y gambas",
-                    "zh-CN": "海鲑配发酵柠檬黄油酱和虾",
-                    "zh-TW": "海鮭配發酵檸檬黃油醬和蝦"
+                    "fi": "Paahdettua merilohta fermentoitu chili-hollandaisella",
+                    "en": "Seared salmon with fermented chili-Hollandaise sauce",
+                    "es": "Salmón ahumado con salsa holandesa fermentada al chile",
+                    "zh-CN": "烤海鲑配发酵辣椒荷兰酱",
+                    "zh-TW": "烤海鮭配發酵辣椒荷蘭醬"
                   },
                   "tags": [
                     "G",
@@ -654,11 +629,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Huli Huli kananpoikaa hawaijilaisittain ja raikasta ananassalsaa",
-                    "en": "Huli Huli Chicken, Hawaiian-style, with fresh pineapple salsa",
-                    "es": "Pollo Huli Huli al estilo hawaiano y salsa fresca de piña",
-                    "zh-CN": "夏威夷风味的胡利胡利鸡块配新鲜菠萝莎莎酱",
-                    "zh-TW": "夏威夷風味的胡利胡利雞塊配新鮮菠蘿莎莎醬"
+                    "fi": "Kananpoikaa Creamy Coconut Curry",
+                    "en": "Chicken with Creamy Coconut Curry",
+                    "es": "Pollo al curry cremoso con coco",
+                    "zh-CN": "奶油椰香咖喱鸡块",
+                    "zh-TW": "奶油椰香咖哩雞塊"
                   },
                   "tags": [
                     "G",
@@ -669,11 +644,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Paahdettuja parmesanperunoita",
-                    "en": "Roasted Parmesan Potatoes",
-                    "es": "Patatas al horno con parmesano",
-                    "zh-CN": "烤帕尔马干酪土豆",
-                    "zh-TW": "烤帕爾馬乾酪土豆"
+                    "fi": "Bataatti-perunamuhennosta",
+                    "en": "Sweet Potato and Potato Mash",
+                    "es": "Guiso de boniato y patata",
+                    "zh-CN": "红薯土豆炖菜",
+                    "zh-TW": "紅薯土豆燉菜"
                   },
                   "tags": [
                     "G",
@@ -684,11 +659,11 @@
                 },
                 {
                   "name": {
-                    "fi": "grillattua kaalia",
-                    "en": "grilled cabbage",
-                    "es": "col a la parrilla",
-                    "zh-CN": "烤卷心菜",
-                    "zh-TW": "烤捲心菜"
+                    "fi": "basmatiriisiä",
+                    "en": "basmati rice",
+                    "es": "arroz basmati",
+                    "zh-CN": "巴斯马蒂大米",
+                    "zh-TW": "巴斯馬蒂大米"
                   },
                   "tags": [
                     "G",
@@ -699,28 +674,51 @@
                 },
                 {
                   "name": {
-                    "fi": "Vegelastuja ja kasviksia sitruuna-tahinikastikkeella",
-                    "en": "Vegetarian dishes and vegetables with lemon-tahini sauce",
-                    "es": "Tostadas vegetarianas y verduras con salsa de limón y tahini",
-                    "zh-CN": "素肉片配蔬菜，佐以柠檬芝麻酱",
-                    "zh-TW": "素肉片配蔬菜，佐以檸檬芝麻醬"
+                    "fi": "kasviksia ja rucolaa",
+                    "en": "vegetables and arugula",
+                    "es": "verduras y rúcula",
+                    "zh-CN": "蔬菜和芝麻菜",
+                    "zh-TW": "蔬菜和芝麻菜"
                   },
                   "tags": [
                     "G",
                     "M",
                     "Veg"
                   ],
-                  "price": "14,00 €"
+                  "price": null
                 },
                 {
                   "name": {
-                    "fi": "Kokoa oma Nordic Soup, juures-omenaliemellä ja runsailla lisukkeilla",
-                    "en": "Create your own Nordic Soup, with vegetable-apple broth and plenty of side dishes",
-                    "es": "Prepara tu propia «Nordic Soup», con caldo de verduras y manzana y abundantes acompañamientos",
-                    "zh-CN": "自制北欧风味浓汤，配以根茎蔬菜苹果汤底和丰富配菜",
-                    "zh-TW": "自制北歐風味濃湯，配以根莖蔬菜蘋果湯底和豐富配菜"
+                    "fi": "Salviaöljyssä pyöräytettyä penneä, härkistä, kurpitsaa ja vegaanista juustoa",
+                    "en": "Penne tossed in sage oil with beef, pumpkin, and vegan cheese",
+                    "es": "Penne salteado con aceite de salvia, ternera, calabaza y queso vegano",
+                    "zh-CN": "用鼠尾草油拌过的笔管面、牛排、南瓜和纯素奶酪",
+                    "zh-TW": "用鼠尾草油拌過的筆管麵、牛排、南瓜和純素乳酪"
                   },
-                  "tags": [],
+                  "tags": [
+                    "M",
+                    "Veg"
+                  ],
+                  "price": "14,00 €"
+                }
+              ]
+            },
+            {
+              "key": "soup",
+              "items": [
+                {
+                  "name": {
+                    "fi": "Porkkana-inkiväärikeittoa",
+                    "en": "Carrot and Ginger Soup",
+                    "es": "Sopa de zanahoria y jengibre",
+                    "zh-CN": "胡萝卜姜汤",
+                    "zh-TW": "胡蘿蔔薑湯"
+                  },
+                  "tags": [
+                    "G",
+                    "M",
+                    "Veg"
+                  ],
                   "price": "12,80 €"
                 }
               ]
@@ -730,11 +728,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Kermaista suklaavanukasta",
-                    "en": "Creamy Chocolate Pudding",
-                    "es": "Pudín cremoso de chocolate",
-                    "zh-CN": "奶油巧克力布丁",
-                    "zh-TW": "奶油巧克力布丁"
+                    "fi": "Mango-passion-limettiunelmaa",
+                    "en": "Mango-Passion Fruit-Lime Dream",
+                    "es": "Un sueño de mango, maracuyá y lima",
+                    "zh-CN": "芒果-百香果-青柠之梦",
+                    "zh-TW": "芒果-百香果-青檸之夢"
                   },
                   "tags": [
                     "G",
@@ -757,11 +755,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Kasvispyöryköitä, grillattuja vihreitä papuja sekä lime-aiolia",
-                    "en": "Vegetable patties, grilled green beans, and lime aioli",
-                    "es": "Albóndigas vegetarianas, judías verdes a la parrilla y alioli de lima",
-                    "zh-CN": "蔬菜丸子、烤青豆和青柠蒜泥蛋黄酱",
-                    "zh-TW": "蔬菜丸子、烤青豆和青檸蒜泥蛋黃醬"
+                    "fi": "Provencen ratatoullea ja paahdettuja kikherneitä sekä tuoreyrttisalaattia",
+                    "en": "Provençal ratatouille, roasted chickpeas, and a fresh herb salad",
+                    "es": "Tarta salada provenzal, garbanzos asados y ensalada de hierbas frescas",
+                    "zh-CN": "普罗旺斯风味烤面包、烤鹰嘴豆和新鲜香草沙拉",
+                    "zh-TW": "普羅旺斯風味烤麵包、烤鷹嘴豆和新鮮香草沙拉"
                   },
                   "tags": [
                     "G",
@@ -771,28 +769,27 @@
                 },
                 {
                   "name": {
-                    "fi": "Maissipaneroitua kanaa ja curry-mangomajoneesia",
-                    "en": "Corn-Breaded Chicken with Curry-Mango Mayonnaise",
-                    "es": "Pollo rebozado con maíz y mayonesa de curry y mango",
-                    "zh-CN": "玉米面裹炸鸡配咖喱芒果蛋黄酱",
-                    "zh-TW": "玉米麵裹炸雞配咖哩芒果蛋黃醬"
+                    "fi": "Kotimaista kananpoikaa cheddarjalapenokastikkeessa",
+                    "en": "Domestic chicken in cheddar jalapeño sauce",
+                    "es": "Pollo de granja con salsa de cheddar y jalapeños",
+                    "zh-CN": "芬兰本土小鸡配切达奶酪酱",
+                    "zh-TW": "芬蘭本土小雞配切達乳酪醬"
                   },
                   "tags": [
                     "G",
-                    "M"
+                    "L"
                   ],
                   "price": "14,80 €"
                 },
                 {
                   "name": {
-                    "fi": "Luftin pekonilla höystetyt pannupihvit sinappikermakastikkeessa",
-                    "en": "Luft's Pan-Fried Patties Topped with Bacon in a Mustard-Cream Sauce",
-                    "es": "Filetes a la plancha de Luft con tocino, acompañados de salsa de mostaza y nata",
-                    "zh-CN": "Luftin配培根的煎肉排，佐芥末奶油酱",
-                    "zh-TW": "Luftin配培根的煎肉排，佐芥末奶油醬"
+                    "fi": "Rapeat porsaanleikkeet bearnaisemajoneesi",
+                    "en": "Crispy Pork Cutlets with Béarnaise Mayonnaise",
+                    "es": "Tiras de cerdo crujientes con mayonesa bearnesa",
+                    "zh-CN": "香脆猪排配贝阿恩酱",
+                    "zh-TW": "香脆豬排配貝阿恩醬"
                   },
                   "tags": [
-                    "G",
                     "L"
                   ],
                   "price": "14,80 €"
@@ -804,22 +801,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "ruiskrutonkeja",
-                    "en": "rye croutons",
-                    "es": "trozos de pan de centeno",
-                    "zh-CN": "黑麦脆饼",
-                    "zh-TW": "黑麥脆餅"
-                  },
-                  "tags": [],
-                  "price": null
-                },
-                {
-                  "name": {
-                    "fi": "Pestoperunamuusia",
-                    "en": "Mashed Potatoes with Herbs",
-                    "es": "Puré de patatas con sal",
-                    "zh-CN": "香草土豆泥",
-                    "zh-TW": "香草土豆泥"
+                    "fi": "Paistettuja perunoita",
+                    "en": "Fried Potatoes",
+                    "es": "Patatas fritas",
+                    "zh-CN": "炸土豆",
+                    "zh-TW": "炸土豆"
                   },
                   "tags": [
                     "G",
@@ -834,14 +820,13 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Kermainen kalakeitto",
-                    "en": "Creamy Fish Soup",
-                    "es": "Sopa cremosa de pescado",
-                    "zh-CN": "奶油鱼汤",
-                    "zh-TW": "奶油魚湯"
+                    "fi": "Ranskalainen sipulikeitto sekä krutonkeja",
+                    "en": "French onion soup and croutons",
+                    "es": "Sopa de cebolla francesa y picatostes",
+                    "zh-CN": "法式洋葱汤配法式面包丁",
+                    "zh-TW": "法式洋蔥湯配法式麵包丁"
                   },
                   "tags": [
-                    "G",
                     "L"
                   ],
                   "price": "11,50 €"
@@ -853,11 +838,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Luftin marjapavlola",
-                    "en": "Luft's Berry Pavlova",
-                    "es": "Pavlova de frutos rojos de Luft",
-                    "zh-CN": "卢夫特的浆果帕夫洛娃",
-                    "zh-TW": "盧夫特的漿果帕夫洛娃"
+                    "fi": "Omena-marjacrumble ja vaniljakastiketta",
+                    "en": "Apple-Berry Crumble with Vanilla Sauce",
+                    "es": "Crumble de manzana y frutos del bosque con salsa de vainilla",
+                    "zh-CN": "苹果浆果碎饼配香草酱",
+                    "zh-TW": "蘋果漿果碎餅配香草醬"
                   },
                   "tags": [
                     "G",
@@ -879,11 +864,25 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Kirjolohta hollandaisekastikkeessa",
-                    "en": "Rainbow Trout in Hollandaise Sauce",
-                    "es": "Trucha arcoíris con salsa holandesa",
-                    "zh-CN": "荷兰酱汁彩虹鳟鱼",
-                    "zh-TW": "荷蘭醬汁彩虹鱒魚"
+                    "fi": "Kasviskaalikääryleitä",
+                    "en": "Vegetable Cabbage Rolls",
+                    "es": "Rollitos de col rellenos de verduras",
+                    "zh-CN": "蔬菜卷心菜卷",
+                    "zh-TW": "蔬菜捲心菜卷"
+                  },
+                  "tags": [
+                    "G",
+                    "Veg"
+                  ],
+                  "price": "14,80 €"
+                },
+                {
+                  "name": {
+                    "fi": "Mehevää uunilohta piparjuuri-smetanakastikkeessa",
+                    "en": "Tender Oven-Baked Salmon in a Horseradish-Smetana Sauce",
+                    "es": "Sujeta jugosa al horno con salsa de rábano picante y smetana",
+                    "zh-CN": "鲜嫩多汁的烤三文鱼配辣根酸奶油酱",
+                    "zh-TW": "鮮嫩多汁的烤三文魚配辣根酸奶油醬"
                   },
                   "tags": [
                     "G",
@@ -893,29 +892,15 @@
                 },
                 {
                   "name": {
-                    "fi": "Kanaa hoisinkastikkeessa",
-                    "en": "Chicken in Hoisin Sauce",
-                    "es": "Pollo con salsa hoisin",
-                    "zh-CN": "鸡肉配霍辛酱",
-                    "zh-TW": "雞肉配霍辛醬"
+                    "fi": "La Ilman maukkaita lindströminpihvejä ja karamellisoitua sipulia ruskeassa kastikkeessa",
+                    "en": "La Ilman's delicious Lindström steaks and caramelized onions in a brown sauce",
+                    "es": "La: Sabrosas chuletas de Lindström y cebolla caramelizada en salsa marrón",
+                    "zh-CN": "La Ilman 美味的林德斯特罗姆牛排，配以焦糖洋葱和棕色酱汁",
+                    "zh-TW": "La Ilman 美味的林德斯特羅姆牛排，配以焦糖洋蔥和棕色醬汁"
                   },
                   "tags": [
                     "G",
-                    "M"
-                  ],
-                  "price": "14,80 €"
-                },
-                {
-                  "name": {
-                    "fi": "Tofua ja kasviksia hoisinkastikkeessa",
-                    "en": "Tofu and Vegetables in Hoisin Sauce",
-                    "es": "Tofu y verduras con salsa hoisin",
-                    "zh-CN": "豆腐和蔬菜配霍辛酱",
-                    "zh-TW": "豆腐和蔬菜配霍辛醬"
-                  },
-                  "tags": [
-                    "G",
-                    "Veg"
+                    "L"
                   ],
                   "price": "14,80 €"
                 }
@@ -926,11 +911,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Keitettyjä perunoita",
-                    "en": "Boiled potatoes",
-                    "es": "Patatas hervidas",
-                    "zh-CN": "水煮土豆",
-                    "zh-TW": "水煮土豆"
+                    "fi": "puolukkahilloa",
+                    "en": "lingonberry jam",
+                    "es": "mermelada de arándanos rojos",
+                    "zh-CN": "越橘果酱",
+                    "zh-TW": "越橘果醬"
                   },
                   "tags": [
                     "G",
@@ -940,11 +925,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Jäätelöbuffet",
-                    "en": "Ice Cream Buffet",
-                    "es": "Buffet de helados",
-                    "zh-CN": "冰淇淋自助餐",
-                    "zh-TW": "冰淇淋自助餐"
+                    "fi": "Samettista perunamuusia",
+                    "en": "Velvety Mashed Potatoes",
+                    "es": "Puré de patatas cremoso",
+                    "zh-CN": "丝滑土豆泥",
+                    "zh-TW": "絲滑土豆泥"
                   },
                   "tags": [
                     "G",
@@ -954,13 +939,15 @@
                 },
                 {
                   "name": {
-                    "fi": "Vegaaninen vaihtoehto pyydettäessä",
-                    "en": "Vegan option available upon request",
-                    "es": "Opción vegana bajo petición",
-                    "zh-CN": "如需素食选项，请提前告知",
-                    "zh-TW": "如需素食選項，請提前告知"
+                    "fi": "Marjapiirakka ja vaniljakastike",
+                    "en": "Berry Pie with Vanilla Sauce",
+                    "es": "Tarta de frutos del bosque y salsa de vainilla",
+                    "zh-CN": "浆果派配香草酱",
+                    "zh-TW": "漿果派配香草醬"
                   },
-                  "tags": [],
+                  "tags": [
+                    "L"
+                  ],
                   "price": null
                 }
               ]
@@ -970,15 +957,15 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Maapähkinävoilla maustettua porkkanasosekeittoa",
-                    "en": "Carrot soup seasoned with peanut butter",
-                    "es": "Sopa de puré de zanahoria aderezada con mantequilla de cacahuete",
-                    "zh-CN": "花生酱风味胡萝卜浓汤",
-                    "zh-TW": "花生醬風味胡蘿蔔濃湯"
+                    "fi": "Siskonmakkarakeitto",
+                    "en": "Sister's Sausage Soup",
+                    "es": "Sopa de salchichas de Siskon",
+                    "zh-CN": "姐姐香肠汤",
+                    "zh-TW": "姐姐香腸湯"
                   },
                   "tags": [
                     "G",
-                    "Veg"
+                    "M"
                   ],
                   "price": "14,00 €"
                 }
@@ -1043,24 +1030,38 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Pollo impanato e maionese al peperoni – Paneroitua kanaa & paprikamajoneesia",
-                    "en": "Pollo impanato e maionese al peperoni – Breaded Chicken & Bell Pepper Mayonnaise",
-                    "es": "Pollo empanado con mayonesa de pimientos – Pollo empanado y mayonesa de pimientos",
-                    "zh-CN": "面包糠炸鸡配辣椒蛋黄酱 – 面包糠炸鸡 & 辣椒蛋黄酱",
-                    "zh-TW": "麵包糠炸雞配辣椒蛋黃醬 – 麵包糠炸雞 & 辣椒蛋黃醬"
+                    "fi": "Ravioli di spinaci con olio al tartufo – Pinaattiravioleja tryffeliöljyssä",
+                    "en": "Spinach Ravioli with Truffle Oil – Spinach Ravioli in Truffle Oil",
+                    "es": "Raviolis de espinacas con aceite de trufa – Raviolis de espinacas con aceite de trufa",
+                    "zh-CN": "菠菜意式饺配松露油 – 菠菜意式饺配松露油",
+                    "zh-TW": "菠菜意式餃配松露油 – 菠菜意式餃配松露油"
                   },
                   "tags": [
+                    "Veg"
+                  ],
+                  "price": "14,00 €"
+                },
+                {
+                  "name": {
+                    "fi": "Pulled pork",
+                    "en": "Pulled pork",
+                    "es": "Carne de cerdo desmenuzada",
+                    "zh-CN": "叉烧肉",
+                    "zh-TW": "叉燒肉"
+                  },
+                  "tags": [
+                    "G",
                     "M"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Baccalà all’ischiana – Ischianilaista turskaa peruna-kesäkurpitsapedillä",
-                    "en": "Baccalà all’ischiana – Ischian-style salt cod on a bed of potatoes and zucchini",
-                    "es": "Baccalà all’ischiana – Bacalao a la isquiana sobre cama de patatas y calabacín",
-                    "zh-CN": "伊斯基亚式盐渍鳕鱼——配土豆和西葫芦",
-                    "zh-TW": "伊斯基亞式鹽漬鱈魚——配土豆和西葫蘆"
+                    "fi": "Pesce in crosta di mandorla – Pangasius-kalaa mantelilla",
+                    "en": "Pesce in crosta di mandorla – Pangasius with almonds",
+                    "es": "Pesce in crosta di mandorla – Pangasius con almendra",
+                    "zh-CN": "杏仁脆皮鱼——杏仁裹鲶鱼",
+                    "zh-TW": "杏仁脆皮魚——杏仁裹鯰魚"
                   },
                   "tags": [
                     "G",
@@ -1070,15 +1071,15 @@
                 },
                 {
                   "name": {
-                    "fi": "Tofu al curry – Currylla maustettua tofua",
-                    "en": "Tofu al curry – Tofu seasoned with curry",
-                    "es": "Tofu al curry – Tofu sazonado con curry",
-                    "zh-CN": "咖喱豆腐——用咖喱调味的豆腐",
-                    "zh-TW": "咖哩豆腐——用咖哩調味的豆腐"
+                    "fi": "Parmigiana di melanzane – Parmesaani-munakoisovuokaa",
+                    "en": "Parmigiana di melanzane – Eggplant Casserole with Parmesan",
+                    "es": "Parmigiana di melanzane – Gratinado de berenjenas al parmesano",
+                    "zh-CN": "帕尔米贾纳茄子——帕尔马干酪茄子烤盘",
+                    "zh-TW": "帕爾米賈納茄子——帕爾馬乾酪茄子烤盤"
                   },
                   "tags": [
                     "G",
-                    "Veg"
+                    "L"
                   ],
                   "price": "14,00 €"
                 }
@@ -1096,11 +1097,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Lihamureketta, pekonikastiketta ja pikkelöityjä punajuuria",
-                    "en": "Meatloaf, bacon sauce, and pickled beets",
-                    "es": "Hamburguesas, salsa de tocino y remolacha encurtida",
-                    "zh-CN": "肉丸、培根酱和腌红菜头",
-                    "zh-TW": "肉丸、培根醬和醃紅菜頭"
+                    "fi": "Paahdettua lohta & tzatzikia",
+                    "en": "Seared Salmon & Tzatziki",
+                    "es": "Salmón a la plancha y tzatziki",
+                    "zh-CN": "烤三文鱼配塔塔基酱",
+                    "zh-TW": "烤三文魚配塔塔基醬"
                   },
                   "tags": [
                     "G",
@@ -1110,11 +1111,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Puna-ahventa ja ruohosipuli-voikastiketta",
-                    "en": "Red Perch with Chive Butter Sauce",
-                    "es": "Perca roja con salsa de mantequilla y cebollino",
-                    "zh-CN": "红鲈鱼配香葱黄油酱",
-                    "zh-TW": "紅鱸魚配香蔥黃油醬"
+                    "fi": "Pippuroitua yön yli haudutettua porsasta & rosmariinikastiketta",
+                    "en": "Pepper-seasoned pork, slow-cooked overnight, with rosemary sauce",
+                    "es": "Cochinillo adobado con pimienta y cocido a fuego lento durante toda la noche, con salsa de romero",
+                    "zh-CN": "撒上胡椒、炖了一整夜的猪肉配迷迭香酱汁",
+                    "zh-TW": "撒上胡椒、燉了一整夜的豬肉配迷迭香醬汁"
                   },
                   "tags": [
                     "G",
@@ -1124,11 +1125,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Kookos-linssipata",
-                    "en": "Coconut and Lentil Stew",
-                    "es": "Guiso de lentejas y coco",
-                    "zh-CN": "椰子扁豆炖菜",
-                    "zh-TW": "椰子扁豆燉菜"
+                    "fi": "Yrteillä höystetyt falafelit ja punajuurihummusta",
+                    "en": "Falafels seasoned with herbs and beetroot hummus",
+                    "es": "Falafels aderezados con hierbas y hummus de remolacha",
+                    "zh-CN": "佐以香草的法拉费和红菜头鹰嘴豆泥",
+                    "zh-TW": "佐以香草的法拉費和紅菜頭鷹嘴豆泥"
                   },
                   "tags": [
                     "G",
@@ -1138,11 +1139,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Perunamuusia/Kauden kasviksia",
-                    "en": "Mashed Potatoes/Seasonal Vegetables",
-                    "es": "Puré de patatas/Verduras de temporada",
-                    "zh-CN": "土豆泥/时令蔬菜",
-                    "zh-TW": "土豆泥/時令蔬菜"
+                    "fi": "Ruskistetulla voilla maustettua perunamuusia/Riisiä",
+                    "en": "Mashed potatoes seasoned with browned butter / Rice",
+                    "es": "Puré de patatas sazonado con mantequilla dorada / Arroz",
+                    "zh-CN": "用焦黄黄油调味的土豆泥/米饭",
+                    "zh-TW": "用焦黃黃油調味的土豆泥/米飯"
                   },
                   "tags": [],
                   "price": "14,00 €"
@@ -1167,7 +1168,7 @@
         }
       }
     },
-    "2026-11-11": {
+    "2026-11-18": {
       "restaurants": {
         "akseli": {
           "closed": false,
@@ -1179,25 +1180,55 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Oregano-sitrus marinoitua kananpoikaa & Caesardressingiä",
-                    "en": "Oregano-Citrus Marinated Chicken & Caesar Dressing",
-                    "es": "Pollo marinado con orégano y cítricos y salsa César",
-                    "zh-CN": "牛至柑橘腌制鸡腿肉配凯撒沙拉酱",
-                    "zh-TW": "牛至柑橘醃製雞腿肉配凱撒沙拉醬"
+                    "fi": "Hitaasti haudutettua puna-ahventa valkoviinikastikkeessa",
+                    "en": "Slow-simmered red perch in a white wine sauce",
+                    "es": "Perca roja cocinada a fuego lento en salsa de vino blanco",
+                    "zh-CN": "用白葡萄酒酱汁慢炖的红鲈鱼",
+                    "zh-TW": "用白葡萄酒醬汁慢燉的紅鱸魚"
                   },
                   "tags": [
                     "G",
+                    "KM",
                     "L"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Lohkoperunoita",
-                    "en": "Potato wedges",
-                    "es": "Patatas en gajos",
-                    "zh-CN": "土豆块",
-                    "zh-TW": "土豆塊"
+                    "fi": "Akselin Karaage kananpoikaa",
+                    "en": "Akseli's Karaage Chicken",
+                    "es": "Pollo Karaage de Akseli",
+                    "zh-CN": "阿克塞尔的炸鸡块",
+                    "zh-TW": "阿克塞爾的炸雞塊"
+                  },
+                  "tags": [
+                    "G",
+                    "KM",
+                    "M"
+                  ],
+                  "price": "14,00 €"
+                },
+                {
+                  "name": {
+                    "fi": "Tonkatsu dippiä",
+                    "en": "Tonkatsu dip",
+                    "es": "Salsa para tonkatsu",
+                    "zh-CN": "炸猪排蘸酱",
+                    "zh-TW": "炸豬排蘸醬"
+                  },
+                  "tags": [
+                    "G",
+                    "M"
+                  ],
+                  "price": null
+                },
+                {
+                  "name": {
+                    "fi": "Paahdettuja perunoita ja baby pinaattia",
+                    "en": "Roasted potatoes and baby spinach",
+                    "es": "Patatas asadas y espinacas baby",
+                    "zh-CN": "烤土豆和嫩菠菜",
+                    "zh-TW": "烤土豆和嫩菠菜"
                   },
                   "tags": [
                     "G",
@@ -1208,11 +1239,11 @@
                 },
                 {
                   "name": {
-                    "fi": "grillitomaatteja",
-                    "en": "grilled tomatoes",
-                    "es": "tomates a la parrilla",
-                    "zh-CN": "烤番茄",
-                    "zh-TW": "烤番茄"
+                    "fi": "Seesam marinoituja neulapapuja",
+                    "en": "Sesame-Marinated Green Beans",
+                    "es": "Judías verdes marinadas con sésamo",
+                    "zh-CN": "Seesam 腌制长豆角",
+                    "zh-TW": "Seesam 醃製長豆角"
                   },
                   "tags": [
                     "G",
@@ -1220,6 +1251,21 @@
                     "Veg"
                   ],
                   "price": null
+                },
+                {
+                  "name": {
+                    "fi": "Paahdettua tofua ja tuoreita kasviksia sitruunapestolla",
+                    "en": "Seared Tofu and Fresh Vegetables with Lemon Pesto",
+                    "es": "Tofu a la plancha con verduras frescas y pesto de limón",
+                    "zh-CN": "烤豆腐配新鲜蔬菜和柠檬青酱",
+                    "zh-TW": "烤豆腐配新鮮蔬菜和檸檬青醬"
+                  },
+                  "tags": [
+                    "G",
+                    "M",
+                    "Veg"
+                  ],
+                  "price": "14,00 €"
                 },
                 {
                   "name": {
@@ -1229,7 +1275,23 @@
                     "zh-CN": "群岛面包",
                     "zh-TW": "群島麵包"
                   },
-                  "tags": [],
+                  "tags": [
+                    "M",
+                    "Veg"
+                  ],
+                  "price": null
+                },
+                {
+                  "name": {
+                    "fi": "Mustikka-murupiirakkaa",
+                    "en": "Blueberry Crumb Pie",
+                    "es": "Tarta de arándanos con migas",
+                    "zh-CN": "蓝莓酥皮派",
+                    "zh-TW": "藍莓酥皮派"
+                  },
+                  "tags": [
+                    "L"
+                  ],
                   "price": null
                 }
               ]
@@ -1259,11 +1321,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Jogurttipannacottaa ja salty caramellia",
-                    "en": "Yogurt Panna Cotta and Salty Caramel",
-                    "es": "Panna cotta de yogur y caramelo salado",
-                    "zh-CN": "酸奶潘娜科塔和咸焦糖",
-                    "zh-TW": "酸奶潘娜科塔和鹹焦糖"
+                    "fi": "Vaniljakastiketta",
+                    "en": "Vanilla Sauce",
+                    "es": "Salsa de vainilla",
+                    "zh-CN": "香草酱",
+                    "zh-TW": "香草醬"
                   },
                   "tags": [
                     "G",
@@ -1271,38 +1333,6 @@
                     "L"
                   ],
                   "price": null
-                }
-              ]
-            },
-            {
-              "key": "burger",
-              "items": [
-                {
-                  "name": {
-                    "fi": "Kokoa oma SMASH-burgerisi lisukkeineen",
-                    "en": "Build your own SMASH burger with toppings",
-                    "es": "Crea tu propia hamburguesa SMASH con los acompañamientos que quieras",
-                    "zh-CN": "自选配料，打造专属的SMASH汉堡",
-                    "zh-TW": "自選配料，打造專屬的SMASH漢堡"
-                  },
-                  "tags": [
-                    "L"
-                  ],
-                  "price": "14,00 €"
-                },
-                {
-                  "name": {
-                    "fi": "Crispy no-beef burgeripihvit",
-                    "en": "Crispy No-Beef Burger Patties",
-                    "es": "Hamburguesas crujientes sin carne de vacuno",
-                    "zh-CN": "酥脆素汉堡肉饼",
-                    "zh-TW": "酥脆素漢堡肉餅"
-                  },
-                  "tags": [
-                    "M",
-                    "Veg"
-                  ],
-                  "price": "14,00 €"
                 }
               ]
             }
@@ -1318,25 +1348,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Soijabolognesella täytetyt kesäkurpitsat",
-                    "en": "Zucchini Stuffed with Soy Bolognese",
-                    "es": "Calabacines rellenos de boloñesa de soja",
-                    "zh-CN": "填入大豆博洛尼亚酱的西葫芦",
-                    "zh-TW": "填入大豆博洛尼亞醬的西葫蘆"
-                  },
-                  "tags": [
-                    "G",
-                    "Veg"
-                  ],
-                  "price": "14,80 €"
-                },
-                {
-                  "name": {
-                    "fi": "Uunissa paahdettua kirjolohta metsäsienikastikkeessa",
-                    "en": "Oven-roasted rainbow trout in a wild mushroom sauce",
-                    "es": "Salmón arcoíris asado al horno con salsa de setas del bosque",
-                    "zh-CN": "烤箱烤鳟鱼配森林蘑菇酱",
-                    "zh-TW": "烤箱烤鱒魚配森林蘑菇醬"
+                    "fi": "Intialaista pinaattikastiketta \"Palak paneer\" leipäjuustosta",
+                    "en": "Indian spinach sauce \"Palak paneer\" made with bread cheese",
+                    "es": "Salsa india de espinacas «Palak paneer» con queso paneer",
+                    "zh-CN": "用面包奶酪制作的印度菠菜酱“Palak paneer”",
+                    "zh-TW": "用麵包乳酪製作的印度菠菜醬“Palak paneer”"
                   },
                   "tags": [
                     "G",
@@ -1346,15 +1362,29 @@
                 },
                 {
                   "name": {
-                    "fi": "Juustogratinoitua uunimakkaraa, lisäksi kurkkurelissiä ja rapeaa sipulia",
-                    "en": "Oven-baked sausage topped with cheese, served with cucumber relish and crispy onions",
-                    "es": "Salchicha al horno gratinada con queso, acompañada de encurtidos de pepino y cebolla crujiente",
-                    "zh-CN": "烤箱烤香肠配芝士焗烤，另配黄瓜酸菜和酥脆洋葱",
-                    "zh-TW": "烤箱烤香腸配芝士焗烤，另配黃瓜酸菜和酥脆洋蔥"
+                    "fi": "Frittikanaa ja gochujangmajoneesia",
+                    "en": "Fried Chicken and Gochujang Mayonnaise",
+                    "es": "Pollo frito y mayonesa de gochujang",
+                    "zh-CN": "炸鸡配韩式辣椒酱蛋黄酱",
+                    "zh-TW": "炸雞配韓式辣椒醬蛋黃醬"
                   },
                   "tags": [
                     "G",
-                    "L"
+                    "M"
+                  ],
+                  "price": "14,80 €"
+                },
+                {
+                  "name": {
+                    "fi": "Yön yli haudutettua BBQ-sticky possua",
+                    "en": "Overnight-simmered BBQ sticky pork",
+                    "es": "Cerdo a la barbacoa con salsa pegajosa, cocido a fuego lento durante toda la noche",
+                    "zh-CN": "经过整夜炖煮的BBQ蜜汁猪肉",
+                    "zh-TW": "經過整夜燉煮的BBQ蜜汁豬肉"
+                  },
+                  "tags": [
+                    "G",
+                    "M"
                   ],
                   "price": "14,80 €"
                 }
@@ -1365,15 +1395,15 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Paahdettua perunaa ja hunajajuureksia",
-                    "en": "Roasted Potatoes and Honey-Glazed Root Vegetables",
-                    "es": "Patatas asadas y tubérculos con miel",
-                    "zh-CN": "烤土豆和蜂蜜胡萝卜",
-                    "zh-TW": "烤土豆和蜂蜜胡蘿蔔"
+                    "fi": "Savupaprikalla maustetut paahtoperunat",
+                    "en": "Roasted Potatoes Seasoned with Smoked Paprika",
+                    "es": "Patatas asadas condimentadas con pimiento ahumado",
+                    "zh-CN": "烟熏辣椒调味的烤土豆",
+                    "zh-TW": "煙燻辣椒調味的烤土豆"
                   },
                   "tags": [
                     "G",
-                    "M"
+                    "Veg"
                   ],
                   "price": null
                 }
@@ -1384,15 +1414,15 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Koskenlaskijan savuporokeittoa",
-                    "en": "The Raftsman's Smoked Reindeer Soup",
-                    "es": "Sopa de salchichas ahumadas del piragüista",
-                    "zh-CN": "急流划手烟熏鲑鱼汤",
-                    "zh-TW": "急流劃手煙燻鮭魚湯"
+                    "fi": "Perinteinen makkarakeitto",
+                    "en": "Traditional Sausage Soup",
+                    "es": "Sopa tradicional de salchichas",
+                    "zh-CN": "传统香肠汤",
+                    "zh-TW": "傳統香腸湯"
                   },
                   "tags": [
                     "G",
-                    "L"
+                    "M"
                   ],
                   "price": "11,50 €"
                 }
@@ -1403,11 +1433,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Suklaamoussea ja kookosmurua",
-                    "en": "Chocolate mousse and coconut flakes",
-                    "es": "Mousse de chocolate y virutas de coco",
-                    "zh-CN": "巧克力慕斯和椰丝",
-                    "zh-TW": "巧克力慕斯和椰絲"
+                    "fi": "Mintulla maustettua mustikkarahkaa",
+                    "en": "Blueberry quark flavored with mint",
+                    "es": "Cuajada de arándanos aromatizada con menta",
+                    "zh-CN": "薄荷风味蓝莓酸奶",
+                    "zh-TW": "薄荷風味藍莓酸奶"
                   },
                   "tags": [
                     "G",
@@ -1429,40 +1459,42 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Rapeaa kiovan kanaa",
-                    "en": "Crispy chicken Kiev",
-                    "es": "Pollo Kiev crujiente",
-                    "zh-CN": "酥脆基辅鸡",
-                    "zh-TW": "酥脆基輔雞"
-                  },
-                  "tags": [],
-                  "price": "14,80 €"
-                },
-                {
-                  "name": {
-                    "fi": "Bolognese -jauhelihakastiketta",
-                    "en": "Bolognese Minced Meat Sauce",
-                    "es": "Salsa boloñesa de carne picada",
-                    "zh-CN": "博洛尼亚肉酱",
-                    "zh-TW": "博洛尼亞肉醬"
+                    "fi": "Gochujang-maustettua nuudelia, kasviksia sekä paahdettua hernistä ja sweet chili -soijaa",
+                    "en": "Gochujang-seasoned noodles, vegetables, roasted peas, and sweet chili soy sauce",
+                    "es": "Fideos aderezados con gochujang, verduras, guisantes tostados y salsa de soja con chile dulce",
+                    "zh-CN": "韩式辣椒酱拌面、时蔬、烤豌豆和甜辣酱油",
+                    "zh-TW": "韓式辣椒醬拌麵、時蔬、烤豌豆和甜辣醬油"
                   },
                   "tags": [
                     "G",
-                    "M"
+                    "Veg"
                   ],
                   "price": "14,80 €"
                 },
                 {
                   "name": {
-                    "fi": "Soijabolognese",
-                    "en": "Soy Bolognese",
-                    "es": "Boloñesa de soja",
-                    "zh-CN": "大豆肉酱",
-                    "zh-TW": "大豆肉醬"
+                    "fi": "Kreikkalainen lasagne \"pastitsio\" parmesaanilla sekä rucolalla",
+                    "en": "Greek lasagna \"pastitsio\" with Parmesan and arugula",
+                    "es": "Lasaña griega «pastitsio» con parmesano y rúcula",
+                    "zh-CN": "希腊千层面“帕斯蒂奇奥”，配帕尔马干酪和芝麻菜",
+                    "zh-TW": "希臘千層麵“帕斯蒂奇奧”，配帕爾馬乾酪和芝麻菜"
+                  },
+                  "tags": [
+                    "L"
+                  ],
+                  "price": "14,80 €"
+                },
+                {
+                  "name": {
+                    "fi": "Pestokanaa, mozzarellaa sekä babypinaattia",
+                    "en": "Chicken, mozzarella, and baby spinach",
+                    "es": "Pollo asado, mozzarella y espinacas baby",
+                    "zh-CN": "香草鸡、马苏里拉奶酪和嫩菠菜",
+                    "zh-TW": "香草雞、馬蘇裡拉乳酪和嫩菠菜"
                   },
                   "tags": [
                     "G",
-                    "Veg"
+                    "L"
                   ],
                   "price": "14,80 €"
                 }
@@ -1473,25 +1505,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "aoilia",
-                    "en": "aioli",
-                    "es": "alioli",
-                    "zh-CN": "蒜香蛋黄酱",
-                    "zh-TW": "蒜香蛋黃醬"
-                  },
-                  "tags": [
-                    "G",
-                    "M"
-                  ],
-                  "price": null
-                },
-                {
-                  "name": {
-                    "fi": "Paahdettua perunaa",
-                    "en": "Roasted Potatoes",
-                    "es": "Patatas asadas",
-                    "zh-CN": "烤土豆",
-                    "zh-TW": "烤土豆"
+                    "fi": "Riisi",
+                    "en": "Rice",
+                    "es": "Arroz",
+                    "zh-CN": "大米",
+                    "zh-TW": "大米"
                   },
                   "tags": [
                     "G",
@@ -1501,24 +1519,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Spagettia",
-                    "en": "Spaghetti",
-                    "es": "Espaguetis",
-                    "zh-CN": "意大利面",
-                    "zh-TW": "義大利麵"
-                  },
-                  "tags": [
-                    "Veg"
-                  ],
-                  "price": null
-                },
-                {
-                  "name": {
-                    "fi": "Mustaherukkarahka",
-                    "en": "Black Currant Quark",
-                    "es": "Cuajada de grosellas negras",
-                    "zh-CN": "黑加仑酸奶",
-                    "zh-TW": "黑加侖酸奶"
+                    "fi": "Omena-kinuskirahka",
+                    "en": "Apple-Caramel Quark",
+                    "es": "Cuarto de manzana con caramelo",
+                    "zh-CN": "苹果焦糖酸奶",
+                    "zh-TW": "蘋果焦糖酸奶"
                   },
                   "tags": [
                     "G",
@@ -1533,15 +1538,15 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Kermainen kalakeitto",
-                    "en": "Creamy Fish Soup",
-                    "es": "Sopa cremosa de pescado",
-                    "zh-CN": "奶油鱼汤",
-                    "zh-TW": "奶油魚湯"
+                    "fi": "Lempeäntulinen kurpitsa-kookoskeitto",
+                    "en": "Mild Pumpkin-Coconut Soup",
+                    "es": "Sopa suave de calabaza y coco",
+                    "zh-CN": "口感温和的南瓜椰子汤",
+                    "zh-TW": "口感溫和的南瓜椰子湯"
                   },
                   "tags": [
                     "G",
-                    "L"
+                    "Veg"
                   ],
                   "price": "14,00 €"
                 }
@@ -1606,24 +1611,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Penne all’arrabbiata – Penne pastaa mausteisella tomaattikastikkeella",
-                    "en": "Penne all’arrabbiata – Penne pasta with spicy tomato sauce",
-                    "es": "Penne all’arrabbiata – Penne con salsa de tomate picante",
-                    "zh-CN": "Penne all’arrabbiata——配以辛辣番茄酱的通心粉",
-                    "zh-TW": "Penne all’arrabbiata——配以辛辣番茄醬的通心粉"
-                  },
-                  "tags": [
-                    "Veg"
-                  ],
-                  "price": "14,00 €"
-                },
-                {
-                  "name": {
-                    "fi": "Polpette piccanti al pomodoro – Mausteisia lihapullia tomaattikastikkeessa",
-                    "en": "Polpette piccanti al pomodoro – Spicy Meatballs in Tomato Sauce",
-                    "es": "Polpette piccanti al pomodoro – Albóndigas picantes en salsa de tomate",
-                    "zh-CN": "Polpette piccanti al pomodoro——番茄酱汁辣味肉丸",
-                    "zh-TW": "Polpette piccanti al pomodoro——番茄醬汁辣味肉丸"
+                    "fi": "Salmone con glassa balsamica e miele – Lohta balsamicolla & hunajalla",
+                    "en": "Salmon with Balsamic Glaze and Honey – Salmon with Balsamic Vinegar & Honey",
+                    "es": "Salmón con glaseado de vinagre balsámico y miel – Salmón con vinagre balsámico y miel",
+                    "zh-CN": "香醋蜂蜜鲑鱼 – 香醋蜂蜜鲑鱼",
+                    "zh-TW": "香醋蜂蜜鮭魚 – 香醋蜂蜜鮭魚"
                   },
                   "tags": [
                     "G",
@@ -1633,28 +1625,27 @@
                 },
                 {
                   "name": {
-                    "fi": "Pesce impanato e salsa tartara – Paneroitua kalaa & tartar-kastiketta",
-                    "en": "Pesce impanato e salsa tartara – Breaded Fish & Tartar Sauce",
-                    "es": "Pesce impanato e salsa tartara – Pescado empanado y salsa tártara",
-                    "zh-CN": "面包屑炸鱼配塔塔酱 – 面包屑炸鱼 & 塔塔酱",
-                    "zh-TW": "麵包屑炸魚配塔塔醬 – 麵包屑炸魚 & 塔塔醬"
+                    "fi": "Pollo alla Kiev – Kievin kanaa",
+                    "en": "Pollo alla Kiev – Chicken Kiev",
+                    "es": "Pollo a la Kiev – Pollo de Kiev",
+                    "zh-CN": "基辅鸡——基辅式炸鸡",
+                    "zh-TW": "基輔雞——基輔式炸雞"
                   },
                   "tags": [
-                    "M"
+                    "L"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Peperoni ripieni – Kasviksilla täytettyjä paprikoita",
-                    "en": "Peperoni Ripieni – Bell Peppers Stuffed with Vegetables",
-                    "es": "Peperoni ripieni – Pimientos rellenos de verduras",
-                    "zh-CN": "佩佩罗尼焗彩椒——蔬菜馅彩椒",
-                    "zh-TW": "佩佩羅尼焗彩椒——蔬菜餡彩椒"
+                    "fi": "Crespelle di spinaci – Pinaattilettuja",
+                    "en": "Crespelle di spinaci – Spinach Crepes",
+                    "es": "Crespelle di spinaci – Crepes de espinacas",
+                    "zh-CN": "菠菜薄饼 – 菠菜煎饼",
+                    "zh-TW": "菠菜薄餅 – 菠菜煎餅"
                   },
                   "tags": [
-                    "G",
-                    "Veg"
+                    "L"
                   ],
                   "price": "14,00 €"
                 }
@@ -1672,11 +1663,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Timjamivoissa paistettuja lohi-tuorejuustopihvejä ja suppilovahverokastiketta",
-                    "en": "Salmon and cream cheese patties sautéed in thyme butter, served with funnel chanterelle sauce",
-                    "es": "Filetes de salmón con queso fresco, fritos en mantequilla de tomillo, y salsa de setas de embudo",
-                    "zh-CN": "用百里香油煎制的鲑鱼鲜奶酪肉饼配漏斗蘑菇酱",
-                    "zh-TW": "用百里香油煎制的鮭魚鮮乳酪肉餅配漏斗蘑菇醬"
+                    "fi": "Mummon lihapullat kermaisella paistinkastikkeella",
+                    "en": "Grandma's Meatballs with Creamy Gravy",
+                    "es": "Albóndigas de la abuela con salsa cremosa para freír",
+                    "zh-CN": "奶奶的肉丸配奶油煎汁",
+                    "zh-TW": "奶奶的肉丸配奶油煎汁"
                   },
                   "tags": [
                     "G",
@@ -1686,22 +1677,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Täyteläinen bellmanin pannu ja suolakurkkua",
-                    "en": "A hearty serving of Bellman's stew and pickled cucumbers",
-                    "es": "Una sartén bien llena de bellman y pepinillos",
-                    "zh-CN": "一盘丰盛的贝尔曼煎饼和腌黄瓜",
-                    "zh-TW": "一盤豐盛的貝爾曼煎餅和醃黃瓜"
-                  },
-                  "tags": [],
-                  "price": "14,00 €"
-                },
-                {
-                  "name": {
-                    "fi": "Kermainen versio pyttipannusta",
-                    "en": "A Creamy Version of Pyttipannu",
-                    "es": "Versión cremosa del pyttipannu",
-                    "zh-CN": "奶油版煎蛋饼",
-                    "zh-TW": "奶油版煎蛋餅"
+                    "fi": "Paistettua päivän kalaa kaprisvoilla",
+                    "en": "Pan-fried fish of the day with caper butter",
+                    "es": "Pescado del día frito con mantequilla de alcaparras",
+                    "zh-CN": "配以酸豆黄油的当日鲜鱼煎菜",
+                    "zh-TW": "配以酸豆黃油的當日鮮魚煎菜"
                   },
                   "tags": [
                     "G",
@@ -1711,36 +1691,25 @@
                 },
                 {
                   "name": {
-                    "fi": "Tofu cacciatore",
-                    "en": "Tofu Cacciatore",
-                    "es": "Tofu a la cacciatore",
-                    "zh-CN": "猎人风味豆腐",
-                    "zh-TW": "獵人風味豆腐"
-                  },
-                  "tags": [],
-                  "price": "14,00 €"
-                },
-                {
-                  "name": {
-                    "fi": "Marinoitua tofua oliivi-timjamikastikkeella",
-                    "en": "Marinated Tofu with Olive-Thyme Sauce",
-                    "es": "Tofu marinado con salsa de aceitunas y tomillo",
-                    "zh-CN": "橄榄百里香酱腌豆腐",
-                    "zh-TW": "橄欖百里香醬醃豆腐"
+                    "fi": "Punajuuri-halloumvuoka & omenakompottia",
+                    "en": "Beet and Halloumi Casserole & Apple Compote",
+                    "es": "Gratinado de remolacha y halloumi con compota de manzana",
+                    "zh-CN": "红菜头哈卢姆烤盘配苹果蜜饯",
+                    "zh-TW": "紅菜頭哈盧姆烤盤配蘋果蜜餞"
                   },
                   "tags": [
                     "G",
-                    "Veg"
+                    "L"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Tilliperunoita",
-                    "en": "Potato wedges",
-                    "es": "Patatas en su piel",
-                    "zh-CN": "薄皮土豆",
-                    "zh-TW": "薄皮土豆"
+                    "fi": "Annanperunaa/ Paistettuja kasviksia",
+                    "en": "Potato Salad / Roasted Vegetables",
+                    "es": "Patatas asadas / Verduras asadas",
+                    "zh-CN": "安娜土豆/ 炒蔬菜",
+                    "zh-TW": "安娜土豆/ 炒蔬菜"
                   },
                   "tags": [],
                   "price": "14,00 €"
@@ -1765,7 +1734,7 @@
         }
       }
     },
-    "2026-11-12": {
+    "2026-11-19": {
       "restaurants": {
         "akseli": {
           "closed": false,
@@ -1777,38 +1746,26 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Rapsakkaa kalaleikettä",
-                    "en": "Crispy Fish Cutlets",
-                    "es": "Filete de pescado crujiente",
-                    "zh-CN": "香脆鱼排",
-                    "zh-TW": "香脆魚排"
+                    "fi": "Talon meheviä jättilihapullia pitkään haudutetussa tomaatti-basilikakastikkeessa",
+                    "en": "The restaurant's succulent giant meatballs in a slow-simmered tomato-basil sauce",
+                    "es": "Las jugosas albóndigas gigantes de la casa en salsa de tomate y albahaca cocinada a fuego lento durante mucho tiempo",
+                    "zh-CN": "本店的肉质鲜嫩巨型肉丸，配以慢炖的番茄罗勒酱",
+                    "zh-TW": "本店的肉質鮮嫩巨型肉丸，配以慢燉的番茄羅勒醬"
                   },
                   "tags": [
-                    "M"
+                    "G",
+                    "KM",
+                    "L"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "tartarkastiketta",
-                    "en": "Tartar sauce",
-                    "es": "salsa tártara",
-                    "zh-CN": "塔塔尔酱",
-                    "zh-TW": "塔塔爾醬"
-                  },
-                  "tags": [
-                    "G",
-                    "L"
-                  ],
-                  "price": null
-                },
-                {
-                  "name": {
-                    "fi": "Ylikypsää possun kylkeä korealaisittain ”Bulgogi”",
-                    "en": "Overcooked Pork Ribs, Korean-Style “Bulgogi”",
-                    "es": "Costillas de cerdo muy hechas al estilo coreano «Bulgogi»",
-                    "zh-CN": "韩式“烤肉”——慢火炖制的猪肋排",
-                    "zh-TW": "韓式“烤肉”——慢火燉制的豬肋排"
+                    "fi": "Grillattua kananpoikaa makean tulisella appelsiini-soijadressingillä",
+                    "en": "Grilled Chicken with a Sweet and Spicy Orange-Soy Dressing",
+                    "es": "Pollo a la parrilla con salsa de naranja y soja, dulce y picante",
+                    "zh-CN": "烤小鸡配甜辣橙香酱油酱汁",
+                    "zh-TW": "烤小雞配甜辣橙香醬油醬汁"
                   },
                   "tags": [
                     "G",
@@ -1819,11 +1776,25 @@
                 },
                 {
                   "name": {
-                    "fi": "Seesamriisiä",
-                    "en": "Sesame Rice",
-                    "es": "Arroz con sésamo",
-                    "zh-CN": "芝麻米饭",
-                    "zh-TW": "芝麻米飯"
+                    "fi": "Rummo-pastaa",
+                    "en": "Rummo pasta",
+                    "es": "Pasta Rummo",
+                    "zh-CN": "鲁莫意面",
+                    "zh-TW": "魯莫意麵"
+                  },
+                  "tags": [
+                    "M",
+                    "Veg"
+                  ],
+                  "price": null
+                },
+                {
+                  "name": {
+                    "fi": "basmatiriisiä",
+                    "en": "basmati rice",
+                    "es": "arroz basmati",
+                    "zh-CN": "巴斯马蒂大米",
+                    "zh-TW": "巴斯馬蒂大米"
                   },
                   "tags": [
                     "G",
@@ -1834,11 +1805,11 @@
                 },
                 {
                   "name": {
-                    "fi": "juuressärää",
-                    "en": "leg cramps",
-                    "es": "dolor en la planta del pie",
-                    "zh-CN": "脚踝酸痛",
-                    "zh-TW": "腳踝痠痛"
+                    "fi": "grillattua juuriselleriä vaahterasiirapilla",
+                    "en": "Grilled celeriac with maple syrup",
+                    "es": "Apio a la parrilla con sirope de arce",
+                    "zh-CN": "烤芹菜根配枫糖浆",
+                    "zh-TW": "烤芹菜根配楓糖漿"
                   },
                   "tags": [
                     "G",
@@ -1849,41 +1820,11 @@
                 },
                 {
                   "name": {
-                    "fi": "paahtoperunoita",
-                    "en": "roasted potatoes",
-                    "es": "patatas asadas",
-                    "zh-CN": "烤土豆",
-                    "zh-TW": "烤土豆"
-                  },
-                  "tags": [
-                    "G",
-                    "M",
-                    "Veg"
-                  ],
-                  "price": null
-                },
-                {
-                  "name": {
-                    "fi": "Itse tehtyjä kasvis-kikhernepihvejä",
-                    "en": "Homemade Vegetable and Chickpea Patties",
-                    "es": "Hamburguesas vegetarianas de garbanzos caseras",
-                    "zh-CN": "自制蔬菜鹰嘴豆饼",
-                    "zh-TW": "自制蔬菜鷹嘴豆餅"
-                  },
-                  "tags": [
-                    "G",
-                    "M",
-                    "Veg"
-                  ],
-                  "price": "14,00 €"
-                },
-                {
-                  "name": {
-                    "fi": "Sitrusjurttia",
-                    "en": "Citrus Yogurt",
-                    "es": "Yogur de cítricos",
-                    "zh-CN": "柑橘酸奶",
-                    "zh-TW": "柑橘酸奶"
+                    "fi": "Nyhtökauraa ja kasviksia makean tulisella appelsiini-soijadressingillä",
+                    "en": "Shredded oats and vegetables with a sweet and spicy orange-soy dressing",
+                    "es": "Copos de avena y verduras con un aderezo de naranja y soja, dulce y picante",
+                    "zh-CN": "手撕燕麦配蔬菜，佐以甜辣橙味酱油沙拉酱",
+                    "zh-TW": "手撕燕麥配蔬菜，佐以甜辣橙味醬油沙拉醬"
                   },
                   "tags": [
                     "G",
@@ -1924,11 +1865,11 @@
                 },
                 {
                   "name": {
-                    "fi": "kylkirouhetta",
-                    "en": "ground pork",
-                    "es": "harina de costilla",
-                    "zh-CN": "肋排碎肉",
-                    "zh-TW": "肋排碎肉"
+                    "fi": "Savurouhetta",
+                    "en": "Smoked Flakes",
+                    "es": "Virutas de madera ahumada",
+                    "zh-CN": "烟熏碎肉",
+                    "zh-TW": "煙燻碎肉"
                   },
                   "tags": [
                     "G",
@@ -1939,15 +1880,14 @@
                 },
                 {
                   "name": {
-                    "fi": "Ohukaisia",
-                    "en": "Pancakes",
-                    "es": "Crepes",
-                    "zh-CN": "薄饼",
-                    "zh-TW": "薄餅"
+                    "fi": "Rahkapancakes",
+                    "en": "Sour Cream Pancakes",
+                    "es": "Tortitas de col",
+                    "zh-CN": "酸奶煎饼",
+                    "zh-TW": "酸奶煎餅"
                   },
                   "tags": [
-                    "M",
-                    "Veg"
+                    "L"
                   ],
                   "price": null
                 },
@@ -1993,11 +1933,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "kermavaahtoa",
-                    "en": "whipped cream",
-                    "es": "nata montada",
-                    "zh-CN": "鲜奶油",
-                    "zh-TW": "鮮奶油"
+                    "fi": "vaniljakermaa",
+                    "en": "vanilla cream",
+                    "es": "crema de vainilla",
+                    "zh-CN": "香草奶油",
+                    "zh-TW": "香草奶油"
                   },
                   "tags": [
                     "G",
@@ -2026,46 +1966,33 @@
                     "zh-CN": "另有纯素版本可供选择",
                     "zh-TW": "另有純素版本可供選擇"
                   },
-                  "tags": [],
-                  "price": "11,50 €"
-                },
-                {
-                  "name": {
-                    "fi": "Tofua hawajilaisessa Huli Huli-kastikkeessa",
-                    "en": "Tofu in Hawaiian Huli Huli Sauce",
-                    "es": "Tofu con salsa hawaiana Huli Huli",
-                    "zh-CN": "夏威夷风味胡利胡利酱拌豆腐",
-                    "zh-TW": "夏威夷風味胡利胡利醬拌豆腐"
-                  },
                   "tags": [
                     "G",
                     "Veg"
                   ],
+                  "price": "11,50 €"
+                },
+                {
+                  "name": {
+                    "fi": "sis. pähkinää)",
+                    "en": "(contains nuts)",
+                    "es": "(contiene nueces)",
+                    "zh-CN": "（含坚果）",
+                    "zh-TW": "（含堅果）"
+                  },
+                  "tags": [],
                   "price": "14,80 €"
                 },
                 {
                   "name": {
-                    "fi": "Hawajilaista Huli Huli -kanaa kotimaisesta broilerin paistileikkeestä",
-                    "en": "Hawaiian Huli Huli Chicken Made with Finnish Broiler Chicken Cutlets",
-                    "es": "Pollo «Huli Huli» al estilo hawaiano, elaborado con filetes de pollo de granja finlandeses",
-                    "zh-CN": "用本土肉鸡炸肉排制作的夏威夷风味“Huli Huli”鸡肉",
-                    "zh-TW": "用本土肉雞炸肉排製作的夏威夷風味“Huli Huli”雞肉"
+                    "fi": "Luftin lohipihvit ja katkarapuskagenkastiketta",
+                    "en": "Luft's Salmon Patties with Shrimp Cake Sauce",
+                    "es": "Filetes de salmón de Luft con salsa de gambas",
+                    "zh-CN": "卢夫特的鲑鱼排配虾饼酱汁",
+                    "zh-TW": "盧夫特的鮭魚排配蝦餅醬汁"
                   },
                   "tags": [
                     "G",
-                    "M"
-                  ],
-                  "price": "14,80 €"
-                },
-                {
-                  "name": {
-                    "fi": "Luftin suussa sulava lasagne, rucolaa ja parmesaania",
-                    "en": "Luft's melt-in-your-mouth lasagna with arugula and Parmesan",
-                    "es": "Lasaña de Luft que se deshace en la boca, con rúcula y parmesano",
-                    "zh-CN": "卢夫特那入口即化的千层面，配芝麻菜和帕尔马干酪",
-                    "zh-TW": "盧夫特那入口即化的千層麵，配芝麻菜和帕爾馬乾酪"
-                  },
-                  "tags": [
                     "L"
                   ],
                   "price": "14,80 €"
@@ -2077,15 +2004,56 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Pilahviriisiä ja yrttejä",
-                    "en": "Wild rice and herbs",
-                    "es": "Arroz pilaf y hierbas aromáticas",
-                    "zh-CN": "香米和香草",
-                    "zh-TW": "香米和香草"
+                    "fi": "Broileria maukkaassa maapähkinäkastikkeessa \"Satay\" (",
+                    "en": "Chicken in a Savory Peanut Sauce \"Satay\" (",
+                    "es": "Pollo en una sabrosa salsa de cacahuete «Satay» (",
+                    "zh-CN": "“萨泰”风味花生酱烤鸡（",
+                    "zh-TW": "“薩泰”風味花生醬烤雞（"
+                  },
+                  "tags": [
+                    "G",
+                    "M"
+                  ],
+                  "price": null
+                },
+                {
+                  "name": {
+                    "fi": "Yrttiriisiä",
+                    "en": "Herb Rice",
+                    "es": "Arroz con hierbas",
+                    "zh-CN": "香草米饭",
+                    "zh-TW": "香草米飯"
                   },
                   "tags": [
                     "G",
                     "Veg"
+                  ],
+                  "price": null
+                },
+                {
+                  "name": {
+                    "fi": "Perunamuusia",
+                    "en": "Mashed Potatoes",
+                    "es": "Puré de patatas",
+                    "zh-CN": "土豆泥",
+                    "zh-TW": "土豆泥"
+                  },
+                  "tags": [
+                    "G",
+                    "L"
+                  ],
+                  "price": null
+                },
+                {
+                  "name": {
+                    "fi": "Kanelilla maustettua pannukakkua",
+                    "en": "Cinnamon-Flavored Pancakes",
+                    "es": "Tortitas con canela",
+                    "zh-CN": "肉桂味煎饼",
+                    "zh-TW": "肉桂味煎餅"
+                  },
+                  "tags": [
+                    "L"
                   ],
                   "price": null
                 }
@@ -2115,15 +2083,13 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Pannukakkua, marjahilloa ja kermavaahtoa",
-                    "en": "Pancakes, berry jam, and whipped cream",
-                    "es": "Tortitas, mermelada de frutos rojos y nata montada",
-                    "zh-CN": "煎饼、浆果果酱和鲜奶油",
-                    "zh-TW": "煎餅、漿果果醬和鮮奶油"
+                    "fi": "hilloa ja vaniljavaahtoa",
+                    "en": "jam and vanilla whipped cream",
+                    "es": "mermelada y crema de vainilla",
+                    "zh-CN": "果酱和香草奶油",
+                    "zh-TW": "果醬和香草奶油"
                   },
-                  "tags": [
-                    "L"
-                  ],
+                  "tags": [],
                   "price": null
                 }
               ]
@@ -2154,43 +2120,40 @@
                 },
                 {
                   "name": {
-                    "fi": "Kanaa tikka masala",
-                    "en": "Chicken Tikka Masala",
-                    "es": "Pollo tikka masala",
-                    "zh-CN": "鸡肉蒂卡马萨拉",
-                    "zh-TW": "雞肉蒂卡馬薩拉"
-                  },
-                  "tags": [
-                    "G",
-                    "L"
-                  ],
-                  "price": "14,80 €"
-                },
-                {
-                  "name": {
-                    "fi": "Mini lihapullia kermakastikkeessa",
-                    "en": "Mini Meatballs in Cream Sauce",
-                    "es": "Mini albóndigas en salsa de nata",
-                    "zh-CN": "奶油酱汁迷你肉丸",
-                    "zh-TW": "奶油醬汁迷你肉丸"
-                  },
-                  "tags": [
-                    "G",
-                    "L"
-                  ],
-                  "price": "14,80 €"
-                },
-                {
-                  "name": {
-                    "fi": "Punajuuripihvejä",
-                    "en": "Beet Patties",
-                    "es": "Filetes de remolacha",
-                    "zh-CN": "红菜头煎饼",
-                    "zh-TW": "紅菜頭煎餅"
+                    "fi": "Linssejä sekä tofua pehmeässä kookos-tomaattikastikkeessa \"Shahi paneer\"",
+                    "en": "Lentils and tofu in a creamy coconut-tomato sauce, \"Shahi paneer\"",
+                    "es": "Lentejas y tofu en una suave salsa de coco y tomate «Shahi paneer»",
+                    "zh-CN": "扁豆和豆腐配柔滑的椰子番茄酱——“沙希帕尼尔”",
+                    "zh-TW": "扁豆和豆腐配柔滑的椰子番茄醬——“沙希帕尼爾”"
                   },
                   "tags": [
                     "G",
                     "Veg"
+                  ],
+                  "price": "14,80 €"
+                },
+                {
+                  "name": {
+                    "fi": "Kermaista gorgonzola-kanapastaa, pinaattia",
+                    "en": "Creamy Gorgonzola Chicken Pasta with Spinach",
+                    "es": "Pasta cremosa con pollo y gorgonzola, espinacas",
+                    "zh-CN": "奶油戈贡佐拉鸡肉意面，配菠菜",
+                    "zh-TW": "奶油戈貢佐拉雞肉意麵，配菠菜"
+                  },
+                  "tags": [],
+                  "price": "14,80 €"
+                },
+                {
+                  "name": {
+                    "fi": "Naudanlihakebabia tomaattikastikkeessa",
+                    "en": "Beef kebab in tomato sauce",
+                    "es": "Kebab de ternera con salsa de tomate",
+                    "zh-CN": "番茄酱炖牛肉串",
+                    "zh-TW": "番茄醬燉牛肉串"
+                  },
+                  "tags": [
+                    "G",
+                    "M"
                   ],
                   "price": "14,80 €"
                 }
@@ -2229,25 +2192,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Riisiä",
-                    "en": "Rice",
-                    "es": "Arroz",
-                    "zh-CN": "大米",
-                    "zh-TW": "大米"
-                  },
-                  "tags": [
-                    "G",
-                    "Veg"
-                  ],
-                  "price": null
-                },
-                {
-                  "name": {
-                    "fi": "Dijonilla maustettua perunamuusia",
-                    "en": "Mashed potatoes seasoned with Dijon mustard",
-                    "es": "Puré de patatas condimentado con Dijon",
-                    "zh-CN": "第戎风味土豆泥",
-                    "zh-TW": "第戎風味土豆泥"
+                    "fi": "mintulla maustettua turkkilaista jogurttia",
+                    "en": "Turkish yogurt flavored with mint",
+                    "es": "yogur turco aromatizado con menta",
+                    "zh-CN": "薄荷风味土耳其酸奶",
+                    "zh-TW": "薄荷風味土耳其酸奶"
                   },
                   "tags": [
                     "G",
@@ -2257,11 +2206,11 @@
                 },
                 {
                   "name": {
-                    "fi": "timjamilla maustettua jogurttia",
-                    "en": "yogurt flavored with thyme",
-                    "es": "yogur aromatizado con tomillo",
-                    "zh-CN": "用百里香调味的酸奶",
-                    "zh-TW": "用百里香調味的酸奶"
+                    "fi": "Riisiä",
+                    "en": "Rice",
+                    "es": "Arroz",
+                    "zh-CN": "大米",
+                    "zh-TW": "大米"
                   },
                   "tags": [
                     "G",
@@ -2284,11 +2233,11 @@
                 },
                 {
                   "name": {
-                    "fi": "mansikkahilloa",
-                    "en": "strawberry jam",
-                    "es": "mermelada de fresa",
-                    "zh-CN": "草莓果酱",
-                    "zh-TW": "草莓果醬"
+                    "fi": "hilloa",
+                    "en": "jam",
+                    "es": "mermelada",
+                    "zh-CN": "果酱",
+                    "zh-TW": "果醬"
                   },
                   "tags": [
                     "G",
@@ -2390,41 +2339,43 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Lasagne tradizionale – Perinteistä lasagnea",
-                    "en": "Traditional Lasagna – Traditional Lasagna",
-                    "es": "Lasaña tradicional – Lasaña tradicional",
-                    "zh-CN": "传统千层面 – 传统千层面",
-                    "zh-TW": "傳統千層麵 – 傳統千層麵"
-                  },
-                  "tags": [
-                    "L"
-                  ],
-                  "price": "14,00 €"
-                },
-                {
-                  "name": {
-                    "fi": "Tacchino cordon bleu – Kalkkuna cordon bleu",
-                    "en": "Tacchino cordon bleu – Turkey cordon bleu",
-                    "es": "Pavo cordon bleu – Pavo cordon bleu",
-                    "zh-CN": "Tacchino cordon bleu – 火鸡香肠卷",
-                    "zh-TW": "Tacchino cordon bleu – 火雞香腸卷"
-                  },
-                  "tags": [
-                    "L"
-                  ],
-                  "price": "14,00 €"
-                },
-                {
-                  "name": {
-                    "fi": "Persico rosso puttanesca – Puna-ahventa ”puttanesca”-kastikkeella",
-                    "en": "Persico rosso puttanesca – Red Perch with “Puttanesca” Sauce",
-                    "es": "Persico rosso a la puttanesca – Lubina roja con salsa «puttanesca»",
-                    "zh-CN": "Persico rosso puttanesca——红鲈鱼配“puttanesca”酱汁",
-                    "zh-TW": "Persico rosso puttanesca——紅鱸魚配“puttanesca”醬汁"
+                    "fi": "Misto di salsiccie – Makkarakimara",
+                    "en": "Misto di salsiccie – Sausage Platter",
+                    "es": "Misto di salsiccie – Surtido de salchichas",
+                    "zh-CN": "Misto di salsiccie – 香肠拼盘",
+                    "zh-TW": "Misto di salsiccie – 香腸拼盤"
                   },
                   "tags": [
                     "G",
                     "M"
+                  ],
+                  "price": "14,00 €"
+                },
+                {
+                  "name": {
+                    "fi": "Persico rosso con datterini e timo – Puna-ahventa kirsikkatomaateilla ja timjamilla",
+                    "en": "Red Perch with Datterini Tomatoes and Thyme – Red Perch with Cherry Tomatoes and Thyme",
+                    "es": "Persico rosso con datterini y tomillo – Perca roja con tomates cherry y tomillo",
+                    "zh-CN": "红鲈配樱桃番茄和百里香 – 红鲈配樱桃番茄和百里香",
+                    "zh-TW": "紅鱸配櫻桃番茄和百里香 – 紅鱸配櫻桃番茄和百里香"
+                  },
+                  "tags": [
+                    "G",
+                    "M"
+                  ],
+                  "price": "14,00 €"
+                },
+                {
+                  "name": {
+                    "fi": "Fagioli e lenticchie alla Toscana – Papuja ja linssejä toscanalaisittain",
+                    "en": "Fagioli e lenticchie alla Toscana – Beans and Lentils, Tuscan-Style",
+                    "es": "Fagioli e lenticchie alla Toscana – Alubias y lentejas al estilo toscano",
+                    "zh-CN": "托斯卡纳风味豆类与扁豆——托斯卡纳式豆类与扁豆",
+                    "zh-TW": "托斯卡納風味豆類與扁豆——托斯卡納式豆類與扁豆"
+                  },
+                  "tags": [
+                    "G",
+                    "Veg"
                   ],
                   "price": "14,00 €"
                 }
@@ -2442,81 +2393,65 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Tempurapaneroitua turskaa ja tillimajoneesia",
-                    "en": "Tempura-Battered Cod with Dill Mayonnaise",
-                    "es": "Bacalao rebozado al estilo Tempura con mayonesa de eneldo",
-                    "zh-CN": "裹了特姆普拉面包屑的鳕鱼配莳萝蛋黄酱",
-                    "zh-TW": "裹了特姆普拉麵包屑的鱈魚配蒔蘿蛋黃醬"
-                  },
-                  "tags": [
-                    "M"
-                  ],
-                  "price": "14,00 €"
-                },
-                {
-                  "name": {
-                    "fi": "Porsaan niskaa kolmen pippurin kastikkeella",
-                    "en": "Pork Neck with Three-Pepper Sauce",
-                    "es": "Cuello de cerdo con salsa de tres pimientas",
-                    "zh-CN": "猪颈肉配三椒酱",
-                    "zh-TW": "豬頸肉配三椒醬"
+                    "fi": "Paahdettua kananpoikaa & limonellokastiketta",
+                    "en": "Roasted Chicken & Lemon Sauce",
+                    "es": "Pollo asado con salsa de limoncillo",
+                    "zh-CN": "烤小鸡 & 柠檬香草酱",
+                    "zh-TW": "烤小雞 & 檸檬香草醬"
                   },
                   "tags": [
                     "G",
-                    "M"
+                    "L"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Chili sin carne",
-                    "en": "Chili con carne",
-                    "es": "Chili sin carne",
-                    "zh-CN": "墨西哥辣肉酱",
-                    "zh-TW": "墨西哥辣肉醬"
+                    "fi": "Hauki-katkarapupihvejä & vaahdotettua ranskankermaa",
+                    "en": "Pike and Shrimp Patties & Whipped French Cream",
+                    "es": "Filetes de lucio y gambas con nata francesa montada",
+                    "zh-CN": "鲈鱼虾肉饼配打发法国奶油",
+                    "zh-TW": "鱸魚蝦肉餅配打發法國奶油"
                   },
                   "tags": [
                     "G",
-                    "Veg"
+                    "L"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Kermaperunoita/Yrttiriisiä",
-                    "en": "Creamy Potatoes/Herb Rice",
-                    "es": "Patatas con nata/Arroz con hierbas",
-                    "zh-CN": "奶油土豆/香草米饭",
-                    "zh-TW": "奶油土豆/香草米飯"
+                    "fi": "Tofu crunchwrapit",
+                    "en": "Tofu Crunch Wraps",
+                    "es": "Crunchwraps de tofu",
+                    "zh-CN": "脆皮豆腐卷",
+                    "zh-TW": "脆皮豆腐卷"
                   },
                   "tags": [],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Hernekeittoa",
-                    "en": "Pea Soup",
-                    "es": "Sopa de guisantes",
-                    "zh-CN": "豌豆汤",
-                    "zh-TW": "豌豆湯"
+                    "fi": "Tofulla, salsalla ja kasviksilla täytetyt paistetut tortillat",
+                    "en": "Baked tortillas stuffed with tofu, salsa, and vegetables",
+                    "es": "Tortillas fritas rellenas de tofu, salsa y verduras",
+                    "zh-CN": "填入豆腐、莎莎酱和蔬菜的烤玉米饼",
+                    "zh-TW": "填入豆腐、莎莎醬和蔬菜的烤玉米餅"
                   },
                   "tags": [
-                    "G",
-                    "M"
+                    "Veg"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Pannukakkua",
-                    "en": "Pancakes",
-                    "es": "Tortita",
-                    "zh-CN": "煎饼",
-                    "zh-TW": "煎餅"
+                    "fi": "Basilikaperunaa/Ratatouille",
+                    "en": "Basil Potatoes/Ratatouille",
+                    "es": "Patatas a la albahaca/Ratatouille",
+                    "zh-CN": "罗勒土豆/法式炖蔬菜",
+                    "zh-TW": "羅勒土豆/法式燉蔬菜"
                   },
-                  "tags": [
-                    "L"
-                  ],
+                  "tags": [],
                   "price": "14,00 €"
                 },
                 {
@@ -2539,7 +2474,7 @@
         }
       }
     },
-    "2026-11-13": {
+    "2026-11-20": {
       "restaurants": {
         "akseli": {
           "closed": false,
@@ -2551,25 +2486,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Jauhelihaburritot, salsaa ja cream fraichea",
-                    "en": "Ground beef burritos, salsa, and crème fraîche",
-                    "es": "Burritos de carne picada, salsa y crème fraîche",
-                    "zh-CN": "肉末卷饼、莎莎酱和鲜奶油",
-                    "zh-TW": "肉末捲餅、莎莎醬和鮮奶油"
-                  },
-                  "tags": [
-                    "KM",
-                    "L"
-                  ],
-                  "price": "14,00 €"
-                },
-                {
-                  "name": {
-                    "fi": "Buffalo marinoituja wingseja",
-                    "en": "Buffalo-style marinated wings",
-                    "es": "Alitas de pollo marinadas al estilo Buffalo",
-                    "zh-CN": "布法罗风味腌制鸡翅",
-                    "zh-TW": "布法羅風味醃製雞翅"
+                    "fi": "Härän Hangersteakia ja juureksia Madeira-kastikkeessa",
+                    "en": "Beef Hanger Steak and Root Vegetables in Madeira Sauce",
+                    "es": "Filete de ternera y verduras en salsa de Madeira",
+                    "zh-CN": "马德拉酱汁炖牛里脊配根茎蔬菜",
+                    "zh-TW": "馬德拉醬汁燉牛裡脊配根莖蔬菜"
                   },
                   "tags": [
                     "G",
@@ -2580,26 +2501,26 @@
                 },
                 {
                   "name": {
-                    "fi": "Aura-juustodippiä",
-                    "en": "Aura Cheese Dip",
-                    "es": "Salsa de queso Aura",
-                    "zh-CN": "奥拉奶酪蘸酱",
-                    "zh-TW": "奧拉乳酪蘸醬"
+                    "fi": "Steak House Rub paahdettua kananpoikaa ja BBQ-kastiketta",
+                    "en": "Steak House Rub Roasted Chicken and BBQ Sauce",
+                    "es": "Pollo asado con «Steak House Rub» y salsa barbacoa",
+                    "zh-CN": "“Steak House Rub”风味烤小鸡配烧烤酱",
+                    "zh-TW": "“Steak House Rub”風味烤小雞配燒烤醬"
                   },
                   "tags": [
                     "G",
                     "KM",
-                    "L"
+                    "M"
                   ],
-                  "price": null
+                  "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Seasoned pannuperunoita",
-                    "en": "Seasoned pan-fried potatoes",
-                    "es": "Patatas fritas sazonadas",
-                    "zh-CN": "调味煎土豆",
-                    "zh-TW": "調味煎土豆"
+                    "fi": "Sour&Cream onion perunoita",
+                    "en": "Sour & Cream Onion Potatoes",
+                    "es": "Patatas «Sour&Cream» con sabor a cebolla",
+                    "zh-CN": "酸奶油洋葱味土豆片",
+                    "zh-TW": "酸奶油洋蔥味土豆片"
                   },
                   "tags": [
                     "G",
@@ -2610,11 +2531,11 @@
                 },
                 {
                   "name": {
-                    "fi": "kauden kasviksia",
-                    "en": "seasonal vegetables",
-                    "es": "verduras de temporada",
-                    "zh-CN": "时令蔬菜",
-                    "zh-TW": "時令蔬菜"
+                    "fi": "paahdettua parsakaalia",
+                    "en": "roasted broccoli",
+                    "es": "brócoli asado",
+                    "zh-CN": "烤西兰花",
+                    "zh-TW": "烤西蘭花"
                   },
                   "tags": [
                     "G",
@@ -2625,17 +2546,32 @@
                 },
                 {
                   "name": {
-                    "fi": "Texmex härkis burritot, salsaa ja kaurafraichea",
-                    "en": "Tex-Mex vegetarian burritos, salsa, and oat fraiche",
-                    "es": "Burritos Tex-Mex de Härkis, salsa y fraiche de avena",
-                    "zh-CN": "Texmex素食卷饼、莎莎酱和燕麦酸奶油",
-                    "zh-TW": "Texmex素食捲餅、莎莎醬和燕麥酸奶油"
+                    "fi": "Punajuuripyöryköitä, hernehummusta, sitruunatahinikastiketta",
+                    "en": "Beet balls, pea hummus, lemon-tahini sauce",
+                    "es": "Bollitos de remolacha, hummus de guisantes, salsa de tahini al limón",
+                    "zh-CN": "红菜头球、豌豆鹰嘴豆泥、柠檬塔希尼酱",
+                    "zh-TW": "紅菜頭球、豌豆鷹嘴豆泥、檸檬塔希尼醬"
                   },
                   "tags": [
+                    "G",
                     "M",
                     "Veg"
                   ],
                   "price": "14,00 €"
+                },
+                {
+                  "name": {
+                    "fi": "rapeita krutonkeja",
+                    "en": "crispy croutons",
+                    "es": "crutones crujientes",
+                    "zh-CN": "香脆的烤面包丁",
+                    "zh-TW": "香脆的烤麵包丁"
+                  },
+                  "tags": [
+                    "M",
+                    "Veg"
+                  ],
+                  "price": null
                 }
               ]
             },
@@ -2644,16 +2580,16 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Tom Kha gai -thaimaalaista kanakeittoa",
-                    "en": "Tom Kha Gai - Thai Chicken Soup",
-                    "es": "Tom Kha gai: sopa tailandesa de pollo",
-                    "zh-CN": "Tom Kha gai——泰国鸡肉汤",
-                    "zh-TW": "Tom Kha gai——泰國雞肉湯"
+                    "fi": "Samettista tomaatti-chevrekeittoa",
+                    "en": "Velvety Tomato and Goat Cheese Soup",
+                    "es": "Sopa cremosa de tomate y queso de cabra",
+                    "zh-CN": "丝滑番茄山羊奶酪汤",
+                    "zh-TW": "絲滑番茄山羊乳酪湯"
                   },
                   "tags": [
                     "G",
                     "KM",
-                    "M"
+                    "L"
                   ],
                   "price": "12,80 €"
                 }
@@ -2664,13 +2600,17 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Irtokarkkibuffet",
-                    "en": "Loose Candy Buffet",
-                    "es": "Buffet de golosinas a granel",
-                    "zh-CN": "散装糖果自助餐",
-                    "zh-TW": "散裝糖果自助餐"
+                    "fi": "Kirpsakkaa marja-lemon curd hyvettä",
+                    "en": "A Delicious Berry-Lemon Curd Treat",
+                    "es": "Delicioso lemon curd con bayas crujientes",
+                    "zh-CN": "清爽的浆果柠檬奶酱甜点",
+                    "zh-TW": "清爽的漿果檸檬奶醬甜點"
                   },
-                  "tags": [],
+                  "tags": [
+                    "G",
+                    "KM",
+                    "L"
+                  ],
                   "price": null
                 }
               ]
@@ -2687,11 +2627,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "\"Shanghai Firecracker\" Härkistä, paprikaa ja parsakaalia Hot and sour-kastikkeessa",
-                    "en": "\"Shanghai Firecracker\" Beef, bell peppers, and broccoli in hot and sour sauce",
-                    "es": "«Shanghai Firecracker»: ternera, pimientos y brócoli en salsa agridulce",
-                    "zh-CN": "“上海爆竹”——牛腩、彩椒和西兰花配酸辣酱",
-                    "zh-TW": "“上海爆竹”——牛腩、彩椒和西蘭花配酸辣醬"
+                    "fi": "\"Tex mex\" chili sin carnea soijarouheesta",
+                    "en": "\"Tex-Mex\" chili sin carne made with soy mince",
+                    "es": "Chili «tex-mex» sin carne, elaborado con soja triturada",
+                    "zh-CN": "用大豆碎肉制作的“Tex-Mex”无肉辣椒酱",
+                    "zh-TW": "用大豆碎肉製作的“Tex-Mex”無肉辣椒醬"
                   },
                   "tags": [
                     "G",
@@ -2701,28 +2641,29 @@
                 },
                 {
                   "name": {
-                    "fi": "Rapeaa paneroitua kalkkunaleikettä ja paprika-aiolia",
-                    "en": "Crispy breaded turkey cutlet with bell pepper aioli",
-                    "es": "Filete de pavo empanado crujiente con alioli de pimiento",
-                    "zh-CN": "酥脆面包屑裹火鸡片配彩椒蒜泥蛋黄酱",
-                    "zh-TW": "酥脆麵包屑裹火雞片配彩椒蒜泥蛋黃醬"
+                    "fi": "Kanafajiitas, paprikaa ja paistettua sipulia",
+                    "en": "Chicken fajitas, bell peppers, and sautéed onions",
+                    "es": "Fajitas de pollo, pimientos y cebolla frita",
+                    "zh-CN": "鸡肉法吉塔、彩椒和煎洋葱",
+                    "zh-TW": "雞肉法吉塔、彩椒和煎洋蔥"
                   },
                   "tags": [
-                    "L"
+                    "G",
+                    "M"
                   ],
                   "price": "14,80 €"
                 },
                 {
                   "name": {
-                    "fi": "Porsaan grillipihvit pippurikermakastikkeella",
-                    "en": "Grilled Pork Chops with Pepper Cream Sauce",
-                    "es": "Filetes de lechón a la parrilla con salsa de nata y pimienta",
-                    "zh-CN": "烤猪排配胡椒奶油酱",
-                    "zh-TW": "烤豬排配胡椒奶油醬"
+                    "fi": "Taco-maustettua jauhelihaa Mexicolaisittain",
+                    "en": "Mexican-Style Taco-Seasoned Ground Meat",
+                    "es": "Carne picada sazonada al estilo mexicano para tacos",
+                    "zh-CN": "墨西哥风味的塔可调味肉末",
+                    "zh-TW": "墨西哥風味的塔可調味肉末"
                   },
                   "tags": [
                     "G",
-                    "L"
+                    "M"
                   ],
                   "price": "14,80 €"
                 }
@@ -2733,29 +2674,40 @@
               "items": [
                 {
                   "name": {
-                    "fi": "vuohenjuustomurua",
-                    "en": "crumbled goat cheese",
-                    "es": "trozos de queso de cabra",
-                    "zh-CN": "山羊奶酪碎",
-                    "zh-TW": "山羊乳酪碎"
+                    "fi": "keitettyjä kananmunia",
+                    "en": "hard-boiled eggs",
+                    "es": "huevos cocidos",
+                    "zh-CN": "煮鸡蛋",
+                    "zh-TW": "煮雞蛋"
                   },
                   "tags": [
                     "G",
-                    "L"
+                    "M"
                   ],
                   "price": null
                 },
                 {
                   "name": {
-                    "fi": "Valkosipulikermaperunat",
-                    "en": "Garlic Cream Potatoes",
-                    "es": "Patatas con nata y ajo",
-                    "zh-CN": "大蒜奶油土豆",
-                    "zh-TW": "大蒜奶油土豆"
+                    "fi": "Tortillakekkerit! Tortilloja, tuoresalsaa, jalapenoja, marinoitua punasipulia",
+                    "en": "Tortilla snacks! Tortillas, fresh salsa, jalapeños, marinated red onions",
+                    "es": "¡Tortillas fritas! Tortillas, salsa fresca, jalapeños y cebolla roja marinada",
+                    "zh-CN": "玉米饼小吃！玉米饼、新鲜莎莎酱、墨西哥辣椒、腌红洋葱",
+                    "zh-TW": "玉米餅小吃！玉米餅、新鮮莎莎醬、墨西哥辣椒、醃紅洋蔥"
+                  },
+                  "tags": [],
+                  "price": null
+                },
+                {
+                  "name": {
+                    "fi": "Frittiperunamix",
+                    "en": "Fried Potato Mix",
+                    "es": "Mezcla de patatas fritas",
+                    "zh-CN": "炸薯条混合包",
+                    "zh-TW": "炸薯條混合包"
                   },
                   "tags": [
                     "G",
-                    "L"
+                    "Veg"
                   ],
                   "price": null
                 }
@@ -2766,15 +2718,15 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Ihana punajuurikeitto",
-                    "en": "Delicious Beet Soup",
-                    "es": "Una deliciosa sopa de remolacha",
-                    "zh-CN": "美味的红菜头汤",
-                    "zh-TW": "美味的紅菜頭湯"
+                    "fi": "Kermainen pinaattikeitto",
+                    "en": "Creamy Spinach Soup",
+                    "es": "Sopa cremosa de espinacas",
+                    "zh-CN": "奶油菠菜汤",
+                    "zh-TW": "奶油菠菜湯"
                   },
                   "tags": [
                     "G",
-                    "Veg"
+                    "L"
                   ],
                   "price": "11,50 €"
                 }
@@ -2785,11 +2737,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Päivän makea herkku",
-                    "en": "Today's Sweet Treat",
-                    "es": "El dulce del día",
-                    "zh-CN": "今日的甜点",
-                    "zh-TW": "今日的甜點"
+                    "fi": "Perjantain herkkulajitelma",
+                    "en": "Friday's Assortment of Delicacies",
+                    "es": "Surtido de delicias del viernes",
+                    "zh-CN": "周五美食拼盘",
+                    "zh-TW": "週五美食拼盤"
                   },
                   "tags": [],
                   "price": null
@@ -2808,26 +2760,41 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Paneroitua puna-ahventa",
-                    "en": "Breaded Red Perch",
-                    "es": "Perca roja empanada",
-                    "zh-CN": "面包屑裹红鲈鱼",
-                    "zh-TW": "麵包屑裹紅鱸魚"
+                    "fi": "Seitan kebabia mausteisessa tomaattikastikkeessa",
+                    "en": "Seitan kebab in a spicy tomato sauce",
+                    "es": "Kebab de seitán en salsa de tomate especiada",
+                    "zh-CN": "香辣番茄酱汁中的面筋烤肉串",
+                    "zh-TW": "香辣番茄醬汁中的麵筋烤肉串"
                   },
                   "tags": [
+                    "Veg"
+                  ],
+                  "price": "14,80 €"
+                },
+                {
+                  "name": {
+                    "fi": "Pariloituja porsaan grillipihvejä",
+                    "en": "Grilled Pork Chops",
+                    "es": "Filetes de cerdo a la parrilla",
+                    "zh-CN": "香煎猪排",
+                    "zh-TW": "香煎豬排"
+                  },
+                  "tags": [
+                    "G",
                     "M"
                   ],
                   "price": "14,80 €"
                 },
                 {
                   "name": {
-                    "fi": "Teriyakilla maustettua kanawokkia nuudeleilla ja kasviksilla",
-                    "en": "Teriyaki-seasoned chicken stir-fry with noodles and vegetables",
-                    "es": "Wok de pollo aderezado con teriyaki, con fideos y verduras",
-                    "zh-CN": "日式照烧鸡肉炒面配蔬菜",
-                    "zh-TW": "日式照燒雞肉炒麵配蔬菜"
+                    "fi": "herneitä sekä remouladekastiketta",
+                    "en": "peas and remoulade sauce",
+                    "es": "guisantes y salsa remoulade",
+                    "zh-CN": "豌豆和雷穆拉德酱",
+                    "zh-TW": "豌豆和雷穆拉德醬"
                   },
                   "tags": [
+                    "G",
                     "M"
                   ],
                   "price": "14,80 €"
@@ -2839,25 +2806,63 @@
               "items": [
                 {
                   "name": {
-                    "fi": "tartarmajoneesia",
-                    "en": "Tartar mayonnaise",
-                    "es": "mayonesa tártara",
-                    "zh-CN": "塔塔尔蛋黄酱",
-                    "zh-TW": "塔塔爾蛋黃醬"
+                    "fi": "pitaleipiä",
+                    "en": "bread rolls",
+                    "es": "panecillos",
+                    "zh-CN": "圣餐饼",
+                    "zh-TW": "聖餐餅"
                   },
                   "tags": [
-                    "G",
+                    "Veg"
+                  ],
+                  "price": null
+                },
+                {
+                  "name": {
+                    "fi": "yrttimaustevoi",
+                    "en": "herb-flavored butter",
+                    "es": "mantequilla con hierbas aromáticas",
+                    "zh-CN": "香草调味黄油",
+                    "zh-TW": "香草調味黃油"
+                  },
+                  "tags": [
+                    "G"
+                  ],
+                  "price": null
+                },
+                {
+                  "name": {
+                    "fi": "Paneroitua turskaa",
+                    "en": "Breaded cod",
+                    "es": "Bacalao rebozado",
+                    "zh-CN": "面包屑裹鳕鱼",
+                    "zh-TW": "麵包屑裹鱈魚"
+                  },
+                  "tags": [
                     "M"
                   ],
                   "price": null
                 },
                 {
                   "name": {
-                    "fi": "Ranskalaiset perunat",
-                    "en": "French fries",
-                    "es": "Patatas a la francesa",
-                    "zh-CN": "法式土豆",
-                    "zh-TW": "法式土豆"
+                    "fi": "Loaded fries cheddarkastiketta, marinoitua punasipuli, valkosipulimajoneesia, chiliä, sekä kevätsipulia",
+                    "en": "Loaded fries with cheddar sauce, marinated red onion, garlic mayonnaise, chili, and green onions",
+                    "es": "Patatas fritas con salsa de cheddar, cebolla roja marinada, mayonesa de ajo, chile y cebolleta",
+                    "zh-CN": "加料薯条：切达奶酪酱、腌红洋葱、大蒜蛋黄酱、辣椒以及葱花",
+                    "zh-TW": "加料薯條：切達乳酪醬、醃紅洋蔥、大蒜蛋黃醬、辣椒以及蔥花"
+                  },
+                  "tags": [
+                    "G"
+                  ],
+                  "price": null
+                },
+                {
+                  "name": {
+                    "fi": "Paahdettuja kasviksia sekä maissia",
+                    "en": "Roasted vegetables and corn",
+                    "es": "Verduras asadas y maíz",
+                    "zh-CN": "烤蔬菜和玉米",
+                    "zh-TW": "烤蔬菜和玉米"
                   },
                   "tags": [
                     "G",
@@ -2867,39 +2872,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Kukkakaaliwingsejä & falafeliejä",
-                    "en": "Cauliflower Wings & Falafels",
-                    "es": "Alitas de coliflor y falafels",
-                    "zh-CN": "花椰菜鸡翅 & 法拉费",
-                    "zh-TW": "花椰菜雞翅 & 法拉費"
-                  },
-                  "tags": [
-                    "G",
-                    "Veg"
-                  ],
-                  "price": null
-                },
-                {
-                  "name": {
-                    "fi": "vegaanista tartarmajoneesia",
-                    "en": "vegan tartar mayonnaise",
-                    "es": "mayonesa vegana para tartar",
-                    "zh-CN": "纯素塔塔蛋黄酱",
-                    "zh-TW": "純素塔塔蛋黃醬"
-                  },
-                  "tags": [
-                    "G",
-                    "Veg"
-                  ],
-                  "price": null
-                },
-                {
-                  "name": {
-                    "fi": "Päivän makea sekä vastajauhettua kahvia",
-                    "en": "Today's treat: freshly ground coffee",
-                    "es": "Un dulce para hoy y café recién molido",
-                    "zh-CN": "今日的甜点和现磨咖啡",
-                    "zh-TW": "今日的甜點和現磨咖啡"
+                    "fi": "Donitsilajitelma",
+                    "en": "Assorted Donuts",
+                    "es": "Surtido de donuts",
+                    "zh-CN": "各种甜甜圈",
+                    "zh-TW": "各種甜甜圈"
                   },
                   "tags": [],
                   "price": null
@@ -2911,15 +2888,15 @@
               "items": [
                 {
                   "name": {
-                    "fi": "DIY - Pho keittobuffet! riisinuudeleita, tofua, kevätsipulia, chiliä, thaibasilikaa, mungpavun ituja, herkkusieniä",
-                    "en": "DIY - Pho Soup Buffet! Rice noodles, tofu, scallions, chili, Thai basil, mung bean sprouts, button mushrooms",
-                    "es": "¡Bufé de sopa pho para hacer tú mismo! Fideos de arroz, tofu, cebolleta, guindilla, albahaca tailandesa, brotes de judías mungo y setas.",
-                    "zh-CN": "DIY——越南河粉自助餐！米粉、豆腐、细香葱、辣椒、泰国罗勒、绿豆芽、蘑菇",
-                    "zh-TW": "DIY——越南河粉自助餐！米粉、豆腐、細香蔥、辣椒、泰國羅勒、綠豆芽、蘑菇"
+                    "fi": "Savulohikeitto",
+                    "en": "Smoked Salmon Soup",
+                    "es": "Sopa de salmón ahumado",
+                    "zh-CN": "烟熏鲑鱼汤",
+                    "zh-TW": "煙燻鮭魚湯"
                   },
                   "tags": [
                     "G",
-                    "Veg"
+                    "L"
                   ],
                   "price": "14,00 €"
                 }
@@ -2984,11 +2961,11 @@
               "items": [
                 {
                   "name": {
-                    "fi": "Pasta al gorgonzola – Gorgonzolapastaa",
-                    "en": "Pasta al Gorgonzola – Gorgonzola Pasta",
-                    "es": "Pasta al gorgonzola – Pasta con gorgonzola",
-                    "zh-CN": "戈贡佐拉奶酪意面 – 戈贡佐拉意面",
-                    "zh-TW": "戈貢佐拉乳酪意麵 – 戈貢佐拉意麵"
+                    "fi": "Pasta incasiata – Uunipastaa jauhelihalla ja Provolone-juustolla",
+                    "en": "Pasta Incasiata – Baked Pasta with Ground Meat and Provolone Cheese",
+                    "es": "Pasta incasiata – Pasta al horno con carne picada y queso provolone",
+                    "zh-CN": "Pasta incasiata——烤箱版意面配肉末和普罗伏洛内奶酪",
+                    "zh-TW": "Pasta incasiata——烤箱版意麵配肉末和普羅伏洛內乳酪"
                   },
                   "tags": [
                     "L"
@@ -2997,25 +2974,25 @@
                 },
                 {
                   "name": {
-                    "fi": "Salmone in crosta di erbe e senape – Yrtti-sinappilohta",
-                    "en": "Salmon in a Herb and Mustard Crust – Herb and Mustard Salmon",
-                    "es": "Salmón en costra de hierbas y mostaza – Salmón con hierbas y mostaza",
-                    "zh-CN": "香草芥末脆皮三文鱼 – 香草芥末三文鱼",
-                    "zh-TW": "香草芥末脆皮三文魚 – 香草芥末三文魚"
+                    "fi": "Cosce di pollo alle cacciatore – Kanan koipia oliivi-tomaattikastikkeella",
+                    "en": "Cosce di pollo alle cacciatore – Chicken Thighs with Olive and Tomato Sauce",
+                    "es": "Cosce di pollo alle cacciatore – Muslos de pollo con salsa de aceitunas y tomate",
+                    "zh-CN": "猎人风味鸡腿——橄榄番茄酱鸡腿",
+                    "zh-TW": "獵人風味雞腿——橄欖番茄醬雞腿"
                   },
                   "tags": [
                     "G",
-                    "L"
+                    "M"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Cotolette alla milanese – Possun pihvejä milanolaisittain",
-                    "en": "Cotolette alla milanese – Milan-style pork cutlets",
-                    "es": "Cotolette alla milanese – Chuleta de cerdo a la milanesa",
-                    "zh-CN": "米兰式炸猪排——米兰风味猪排",
-                    "zh-TW": "米蘭式炸豬排——米蘭風味豬排"
+                    "fi": "Gambretti nuggets – Rapunugetteja",
+                    "en": "Gambretti Nuggets – Shrimp Nuggets",
+                    "es": "Nuggets de gambas – Nuggets de cangrejo",
+                    "zh-CN": "Gambretti 蟹肉块——小龙虾肉块",
+                    "zh-TW": "Gambretti 蟹肉塊——小龍蝦肉塊"
                   },
                   "tags": [
                     "L"
@@ -3024,11 +3001,11 @@
                 },
                 {
                   "name": {
-                    "fi": "Crespelle agli spinaci con ribes rosso – Pinaattilettuja & puolukkahilloa",
-                    "en": "Spinach Crepes with Red Currant Jam – Spinach Crepes & Red Currant Jam",
-                    "es": "Crepes de espinacas con grosellas rojas – Crepes de espinacas y mermelada de grosellas rojas",
-                    "zh-CN": "菠菜薄饼配红醋栗果酱 – 菠菜薄饼与红醋栗果酱",
-                    "zh-TW": "菠菜薄餅配紅醋栗果醬 – 菠菜薄餅與紅醋栗果醬"
+                    "fi": "Torta salata – Kasvispiirakkaa",
+                    "en": "Torta salata – Vegetable Pie",
+                    "es": "Torta salata – Empanada de verduras",
+                    "zh-CN": "Torta salata——蔬菜馅饼",
+                    "zh-TW": "Torta salata——蔬菜餡餅"
                   },
                   "tags": [
                     "L"
@@ -3047,6 +3024,17 @@
             {
               "key": "main",
               "items": [
+                {
+                  "name": {
+                    "fi": "Lapset mukaan töihin päivä!",
+                    "en": "Take Your Kids to Work Day!",
+                    "es": "¡Día de «Lleva a tus hijos al trabajo»!",
+                    "zh-CN": "“带孩子上班日”！",
+                    "zh-TW": "“帶孩子上班日”！"
+                  },
+                  "tags": [],
+                  "price": "14,00 €"
+                },
                 {
                   "name": {
                     "fi": "Pizza perjantai!!",
@@ -3071,29 +3059,40 @@
                 },
                 {
                   "name": {
-                    "fi": "Kana-aurajuustopasta",
-                    "en": "Chicken and Feta Cheese Pasta",
-                    "es": "Pasta con pollo y queso de rúcula",
-                    "zh-CN": "鸡肉蓝纹奶酪意面",
-                    "zh-TW": "雞肉藍紋乳酪意麵"
+                    "fi": "Friteeratut ”kanansormet”",
+                    "en": "Deep-Fried \"Chicken Fingers\"",
+                    "es": "«Dedos de pollo» fritos",
+                    "zh-CN": "油炸“鸡手指”",
+                    "zh-TW": "油炸“雞手指”"
                   },
                   "tags": [
-                    "L"
+                    "M"
                   ],
                   "price": "14,00 €"
                 },
                 {
                   "name": {
-                    "fi": "Marinoituja soijasuikaleita ja sieniä tomaattikastikkeessa",
-                    "en": "Marinated soy strips and mushrooms in tomato sauce",
-                    "es": "Tiras de soja marinadas y setas en salsa de tomate",
-                    "zh-CN": "腌制大豆条和蘑菇配番茄酱",
-                    "zh-TW": "醃製大豆條和蘑菇配番茄醬"
+                    "fi": "Puutarhurin kasvispihvit",
+                    "en": "The Gardener's Veggie Burgers",
+                    "es": "Hamburguesas de verduras del jardinero",
+                    "zh-CN": "园丁的蔬菜汉堡",
+                    "zh-TW": "園丁的蔬菜漢堡"
                   },
                   "tags": [
                     "G",
                     "Veg"
                   ],
+                  "price": "14,00 €"
+                },
+                {
+                  "name": {
+                    "fi": "Ranskalaisia/dippejä",
+                    "en": "French fries/dips",
+                    "es": "Palitos de pan/salsas",
+                    "zh-CN": "法式面包/蘸酱",
+                    "zh-TW": "法式麵包/蘸醬"
+                  },
+                  "tags": [],
                   "price": "14,00 €"
                 },
                 {
