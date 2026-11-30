@@ -994,6 +994,11 @@
     "es": "Salmón con salsa cremosa de Dijon",
     "zh-CN": "涂有奶油第戎酱的海鲑鱼"
   },
+  "Creamy cashew-kukkakaalikeittoa": {
+    "en": "Creamy Cashew and Cauliflower Soup",
+    "es": "Sopa cremosa de coliflor y anacardos",
+    "zh-CN": "奶油腰果花椰菜汤"
+  },
   "Creamy dijon -kuorrutettua merilohta": {
     "en": "Salmon with a creamy Dijon glaze",
     "es": "Salmón con glaseado cremoso de Dijon",
@@ -1359,6 +1364,11 @@
     "es": "Cebolla frita",
     "zh-CN": "炸洋葱"
   },
+  "Friteerattua tempuraturskaa": {
+    "en": "Deep-Fried Tempura Cod",
+    "es": "Tempura de bacalao frita",
+    "zh-CN": "油炸鳕鱼"
+  },
   "Friteerattua tempuraturskaa ja wokattuja kasviksia": {
     "en": "Deep-fried tempura cod and stir-fried vegetables",
     "es": "Tempura de bacalao frita y verduras salteadas al wok",
@@ -1548,6 +1558,11 @@
     "en": "Baked Halloumi with Tomatoes & Figs",
     "es": "Halloumi al horno con tomate y higos",
     "zh-CN": "哈卢米奶酪番茄烤菜配无花果"
+  },
+  "Halloumi-punajuuripihvejä": {
+    "en": "Halloumi and Beet Patties",
+    "es": "Filetes de halloumi y remolacha",
+    "zh-CN": "哈卢米奶酪红菜头煎饼"
   },
   "Halloumijuusto & kirsikkatomaattiuunipaistos": {
     "en": "Halloumi Cheese & Cherry Tomato Baked Dish",
@@ -2253,6 +2268,11 @@
     "en": "Chicken with a red wine sauce flavored with juniper berries",
     "es": "Pollo con salsa de vino tinto aromatizada con bayas de enebro",
     "zh-CN": "小鸡配以用刺柏浆果调味的红酒酱汁"
+  },
+  "Kananpoikaa ”Buffalon style”": {
+    "en": "Chicken \"Buffalo Style\"",
+    "es": "Pollo «al estilo Buffalo»",
+    "zh-CN": "“布法罗风味”小鸡块"
   },
   "Kanapihvejä ja aurajuustokastiketta": {
     "en": "Chicken Cutlets with Blue Cheese Sauce",
@@ -3949,6 +3969,11 @@
     "es": "Albóndigas de la abuela con salsa cremosa para freír",
     "zh-CN": "奶奶的肉丸配奶油煎汁"
   },
+  "Munakoisotäytteisisäravioleja, nyhtökauraa, paahdettuja kirsikkatomaatteja, voipapuja Beurre Blanc-kastikkeessa": {
+    "en": "Eggplant-stuffed eggplant, pulled oats, roasted cherry tomatoes, and butter beans in Beurre Blanc sauce",
+    "es": "Calabacines rellenos de berenjena, avena desmenuzada, tomates cherry asados y judías blancas con salsa Beurre Blanc",
+    "zh-CN": "填入茄子馅的内馅卷心菜、手撕燕麦、烤樱桃番茄、佐以白黄油酱的黄油豆"
+  },
   "Mureaa porsaan niskaa mausteisessa tomaattikastikkeessa & paahdettua pekonia": {
     "en": "Tender pork neck in a spicy tomato sauce & crispy bacon",
     "es": "Cuarto de cerdo tierno en salsa de tomate especiada y tocino tostado",
@@ -3988,6 +4013,11 @@
     "en": "A Blackcurrant-Marshmallow Dream",
     "es": "Un sueño de grosellas negras y malvaviscos",
     "zh-CN": "黑加仑棉花糖之梦"
+  },
+  "Mustaherukka-mascarpone-kinuskihyvettä": {
+    "en": "Black Currant-Mascarpone-Caramel Delight",
+    "es": "Barrita de grosellas negras, mascarpone y caramelo",
+    "zh-CN": "黑加仑马斯卡彭焦糖布丁"
   },
   "Mustaherukkarahka": {
     "en": "Black Currant Quark",
@@ -5684,6 +5714,11 @@
     "es": "Perca roja cocinada a fuego lento con salsa Green Goddess",
     "zh-CN": "慢炖红鲈鱼配“绿女神”酱汁"
   },
+  "Pitkään haudutettua puna-ahventa Gremolata kuorrutteella": {
+    "en": "Slow-cooked red perch with a gremolata glaze",
+    "es": "Perca roja cocinada a fuego lento con cobertura de gremolata",
+    "zh-CN": "慢炖红鲈鱼配格雷莫拉塔酱"
+  },
   "Pitkään haudutettua tomaatti-basilikakastiketta jauhiksella": {
     "en": "Slow-simmered tomato-basil sauce with ground meat",
     "es": "Salsa de tomate y albahaca cocinada a fuego lento durante mucho tiempo, con puré",
@@ -6763,6 +6798,11 @@
     "en": "Crispy Cornflakes Chicken",
     "es": "Pollo crujiente con copos de maíz",
     "zh-CN": "香脆玉米片鸡"
+  },
+  "Rapsakkaa broileria": {
+    "en": "Crispy Chicken",
+    "es": "Pollo crujiente",
+    "zh-CN": "香脆炸鸡"
   },
   "Rapsakkaa kalaleikettä": {
     "en": "Crispy Fish Cutlets",
@@ -9629,6 +9669,11 @@
     "es": "parmesano",
     "zh-CN": "帕尔马干酪"
   },
+  "parmesantomua": {
+    "en": "Parmesan cheese",
+    "es": "queso parmesano",
+    "zh-CN": "帕尔马干酪"
+  },
   "perunalaatikkoa": {
     "en": "potato crate",
     "es": "caja de patatas",
@@ -9728,6 +9773,11 @@
     "en": "sesame-chili mayonnaise",
     "es": "mayonesa de sésamo y chile",
     "zh-CN": "芝麻辣椒蛋黄酱"
+  },
+  "seesami-Hoisindippiä": {
+    "en": "Sesame-Hoisin Dip",
+    "es": "Salsa hoisin de sésamo",
+    "zh-CN": "芝麻味海鲜酱"
   },
   "seesammajoneesia": {
     "en": "sesame mayonnaise",
@@ -9868,6 +9918,11 @@
     "en": "pickled cucumbers",
     "es": "pepinillos en salmuera",
     "zh-CN": "腌黄瓜"
+  },
+  "sweet chilifraichea": {
+    "en": "sweet chili fraiche",
+    "es": "salsa de chile dulce fresca",
+    "zh-CN": "甜辣椒弗雷切"
   },
   "tai joulusinappia": {
     "en": "or Christmas mustard",
